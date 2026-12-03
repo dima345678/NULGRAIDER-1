@@ -5,35 +5,45 @@
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>NULGRAIDER</title>
 <style>
-@property --deg { syntax: '<angle>'; inherits: false; initial-value: 171deg; }
+@property --half { syntax: '<angle>'; inherits: false; initial-value: 85.5deg; }
 :root{--bg:#0b0e15;--c:#131824;--l:#1c2333;--b:#273147;--g:#ffd700;--gr:#22c55e;--r:#ef4444;--m:#94a3b8}
 *{box-sizing:border-box;margin:0;padding:0;font-family:sans-serif;-webkit-tap-highlight-color:transparent}
 body{background:#0b0e15;color:#f8fafc;min-height:100vh;padding-bottom:24px;overflow-x:hidden}
-header{background:#111624;border-bottom:1px solid var(--b);padding:10px 14px;display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap}
-.logo{font-size:20px;font-weight:900;letter-spacing:1px}.nul{color:var(--g)}.grd{color:#fff}
-.hr{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.bw{display:flex;align-items:center;gap:6px;background:var(--l);padding:4px 7px 4px 10px;border-radius:10px;border:1px solid var(--b)}
+header{background:#111624;border-bottom:1px solid var(--b);padding:10px 12px 8px}
+.top-brand{display:flex;align-items:center;justify-content:center;gap:7px;margin-bottom:9px}
+.w-ico{width:22px;height:22px;filter:drop-shadow(0 0 8px rgba(255,215,0,.45))}
+.logo{font-size:20px;font-weight:900;letter-spacing:1.2px}.nul{color:var(--g)}.grd{color:#fff}
+.hr{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.bw{display:flex;align-items:center;gap:7px;background:var(--l);padding:4px 6px 4px 10px;border-radius:10px;border:1px solid var(--b)}
 .bal{font-weight:800;font-size:13px;color:var(--gr)}
-.db{background:linear-gradient(180deg,#28d868,#16a34a);color:#041f0d;border:0;border-radius:7px;padding:5px 9px;font-weight:800;font-size:11px;cursor:pointer;box-shadow:0 2px 0 #0f5128;transition:transform .08s}
+.db{position:relative;overflow:hidden;background:linear-gradient(180deg,#26b981,#15803d);color:#fff;border:1px solid #34d399;border-radius:7px;padding:5px 10px;font-weight:800;font-size:11px;cursor:pointer;display:flex;align-items:center;gap:5px;box-shadow:0 2px 0 #064e3b,0 0 12px rgba(34,197,94,.28);transition:transform .08s}
+.db::before{content:"";position:absolute;top:0;left:-100%;width:60%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-25deg);animation:shine 2.8s infinite}
 .db:active{transform:translateY(2px);box-shadow:none}
-.ab{background:#232c40;color:var(--g);border:1px solid #394663;border-radius:9px;padding:5px 9px;font-weight:800;font-size:12px;cursor:pointer;position:relative;box-shadow:0 2px 0 #151b29;transition:transform .08s}
+.plus-b{display:inline-flex;align-items:center;justify-content:center;width:15px;height:15px;border-radius:4px;background:rgba(255,255,255,.22);font-size:13px;font-weight:900;line-height:1}
+.ab{background:#232c40;color:var(--g);border:1px solid #394663;border-radius:9px;padding:6px 9px;font-weight:800;font-size:12px;cursor:pointer;position:relative;box-shadow:0 2px 0 #151b29;transition:transform .08s}
 .ab:active{transform:translateY(2px);box-shadow:none}
 .bdg{position:absolute;top:-5px;right:-5px;background:var(--r);color:#fff;font-size:10px;padding:1px 5px;border-radius:9px}
-.gb,.pp{display:flex;align-items:center;gap:5px;border-radius:9px;padding:5px 10px;font-weight:700;font-size:12px;cursor:pointer;box-shadow:0 2px 0 #151b29;transition:transform .08s}
+.gb,.pp{display:flex;align-items:center;gap:5px;border-radius:9px;padding:6px 10px;font-weight:700;font-size:12px;cursor:pointer;box-shadow:0 2px 0 #151b29;transition:transform .08s}
 .gb:active,.pp:active{transform:translateY(2px);box-shadow:none}
 .gb{background:#fff;color:#111;border:0}.pp{background:var(--l);border:1px solid var(--b);color:#fff}
 .ava{width:20px;height:20px;border-radius:50%;background:var(--g);color:#000;font-weight:900;font-size:11px;display:flex;align-items:center;justify-content:center}
-.box{max-width:480px;margin:0 auto;padding:14px}
-.card{background:var(--c);border:1px solid var(--b);border-radius:18px;padding:18px 14px;margin-bottom:12px;text-align:center}
-.whl{position:relative;width:254px;height:254px;margin:0 auto 14px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#0c101a;box-shadow:inset 0 0 20px rgba(0,0,0,.85),0 0 0 3px #1d2536}
-.rng{position:absolute;inset:8px;border-radius:50%;--deg:171deg;background:conic-gradient(from 180deg,var(--gr) 0deg var(--deg),#1c2436 var(--deg) 360deg);transition:--deg .45s cubic-bezier(.22,1,.36,1)}
-.x10-arc{position:absolute;inset:8px;border-radius:50%;background:conic-gradient(from 173deg,#ffd700 0deg 14deg,transparent 14deg 360deg);z-index:2;pointer-events:none;filter:drop-shadow(0 0 5px rgba(255,215,0,.85))}
-.x10-tag{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);background:#ffd700;color:#1a1100;font-size:9px;font-weight:900;padding:1px 5px;border-radius:5px;z-index:5;letter-spacing:.5px;box-shadow:0 0 8px rgba(255,215,0,.9);pointer-events:none}
-.compass{position:absolute;inset:8px;border-radius:50%;background:repeating-conic-gradient(from -0.5deg,rgba(255,255,255,.22) 0deg 1deg,transparent 1deg 6deg);-webkit-mask-image:radial-gradient(circle,transparent 84px,#000 85px);mask-image:radial-gradient(circle,transparent 84px,#000 85px);z-index:3;pointer-events:none}
-.inn{position:relative;width:176px;height:176px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#1a2234,#0e131e 75%);border:2px solid #2e3a54;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:4;box-shadow:0 0 18px rgba(0,0,0,.8)}
-.ch{font-size:32px;font-weight:900}.wp{font-size:13px;color:var(--g);font-weight:700;margin-top:3px}
-.orb{position:absolute;inset:0;border-radius:50%;z-index:6;pointer-events:none}
-.ptr{position:absolute;top:-5px;left:50%;transform:translateX(-50%);width:26px;height:24px;background:linear-gradient(135deg,#fff3a1 0%,#ffd700 48%,#d97706 52%,#b45309 100%);clip-path:polygon(0 0,100% 0,50% 100%);filter:drop-shadow(0 3px 5px rgba(0,0,0,.9))}
+  .box{max-width:480px;margin:0 auto;padding:12px 14px}
+.card{background:var(--c);border:1px solid var(--b);border-radius:18px;padding:16px 14px;margin-bottom:12px;text-align:center}
+.whl{position:relative;width:276px;height:276px;margin:0 auto 12px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:radial-gradient(circle,#111726 52%,#0a0e17 100%);box-shadow:inset 0 0 22px rgba(0,0,0,.9)}
+.ext-ticks{position:absolute;inset:2px;border-radius:50%;background:repeating-conic-gradient(from -0.6deg,rgba(255,255,255,.18) 0deg 1.2deg,transparent 1.2deg 6deg);-webkit-mask-image:radial-gradient(circle,transparent 118px,#000 119px,#000 131px,transparent 132px);mask-image:radial-gradient(circle,transparent 118px,#000 119px,#000 131px,transparent 132px);pointer-events:none}
+.ext-maj{position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(from -0.8deg,rgba(255,255,255,.42) 0deg 1.6deg,transparent 1.6deg 30deg);-webkit-mask-image:radial-gradient(circle,transparent 116px,#000 117px,#000 136px,transparent 137px);mask-image:radial-gradient(circle,transparent 116px,#000 117px,#000 136px);pointer-events:none}
+.rng{position:absolute;inset:24px;border-radius:50%;--half:85.5deg;background:conic-gradient(from 0deg,#1c2436 0deg calc(180deg - var(--half)),var(--gr) calc(180deg - var(--half)) calc(180deg + var(--half)),#1c2436 calc(180deg + var(--half)) 360deg);transition:--half .45s cubic-bezier(.22,1,.36,1);box-shadow:inset 0 0 14px rgba(0,0,0,.7)}
+.x10-arc{position:absolute;inset:24px;border-radius:50%;background:conic-gradient(from 173deg,#ffd700 0deg 14deg,transparent 14deg 360deg);z-index:2;pointer-events:none;filter:drop-shadow(0 0 6px rgba(255,215,0,.9))}
+.x10-tag{position:absolute;bottom:29px;left:50%;transform:translateX(-50%);background:#ffd700;color:#1a1100;font-size:8px;font-weight:900;padding:1px 4px;border-radius:4px;z-index:5;letter-spacing:.4px;pointer-events:none}
+.inn{position:relative;width:162px;height:162px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#182032,#0c111b 75%);border:2px solid #2b364e;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:4;box-shadow:0 0 20px rgba(0,0,0,.85)}
+.ch{font-size:30px;font-weight:900}.wp{font-size:12px;color:var(--g);font-weight:700;margin-top:3px}
+.lbl{position:absolute;font-size:9px;font-weight:800;color:rgba(255,255,255,.38);z-index:5;pointer-events:none}
+.l100{top:64px;left:50%;transform:translateX(-50%)}
+.l0{bottom:64px;left:50%;transform:translateX(-50%)}
+.l50l{left:63px;top:50%;transform:translateY(-50%)}
+.l50r{right:63px;top:50%;transform:translateY(-50%)}
+.orb{position:absolute;inset:24px;border-radius:50%;z-index:6;pointer-events:none}
+.chev{position:absolute;top:4px;left:50%;transform:translateX(-50%);width:26px;height:20px;background:linear-gradient(135deg,#fff3a1 0%,#ffd700 48%,#d97706 52%,#92400e 100%);clip-path:polygon(50% 0%,100% 100%,50% 74%,0% 100%);filter:drop-shadow(0 2px 5px rgba(0,0,0,.95))}
 .st-wrap{position:relative;min-height:24px;margin-bottom:12px;display:flex;align-items:center;justify-content:center}
 .st{font-weight:800;font-size:14px;position:relative;z-index:2}
 .win{color:var(--gr);text-shadow:0 0 12px rgba(34,197,94,.5)}.lose{color:var(--r)}
@@ -69,9 +79,17 @@ input{width:100%;background:#0b0f18;border:1px solid var(--b);border-radius:10px
 </head>
 <body>
 <header>
-  <div class="logo"><span class="nul">NUL</span><span class="grd">GRAIDER</span></div>
+  <div class="top-brand">
+    <svg class="w-ico" viewBox="0 0 24 24" fill="none">
+      <rect x="2" y="5" width="20" height="15" rx="3.5" fill="#ffd700"/>
+      <path d="M2 8.5C2 6.57 3.57 5 5.5 5H17.5C18.88 5 20 6.12 20 7.5V9H2V8.5Z" fill="#d97706"/>
+      <rect x="15" y="11" width="7" height="5" rx="1.5" fill="#131824"/>
+      <circle cx="17.8" cy="13.5" r="1.2" fill="#ffd700"/>
+    </svg>
+    <div class="logo"><span class="nul">NUL</span><span class="grd">GRAIDER</span></div>
+  </div>
   <div class="hr">
-    <div class="bw"><span class="bal" id="b">0 ₽</span><button class="db" onclick="uiSnd(4);openDep()">Пополнить баланс 👛</button></div>
+    <div class="bw"><span class="bal" id="b">0 ₽</span><button class="db" onclick="uiSnd(4);openDep()"><span class="plus-b">+</span>Пополнить баланс</button></div>
     <button class="ab" onclick="uiSnd(4);openAdm()">Админ<span class="bdg" id="bg" style="display:none">0</span></button>
     <div id="au"></div>
   </div>
@@ -79,12 +97,20 @@ input{width:100%;background:#0b0f18;border:1px solid var(--b);border-radius:10px
 <div class="box">
   <div class="card">
     <div class="whl">
+      <div class="ext-ticks"></div>
+      <div class="ext-maj"></div>
       <div class="rng" id="r"></div>
       <div class="x10-arc"></div>
-      <div class="compass"></div>
       <div class="x10-tag">X10</div>
-      <div class="orb" id="o"><div class="ptr"></div></div>
-      <div class="inn"><div class="ch" id="c">47.5%</div><div class="wp" id="w">Выигрыш: 200 ₽</div></div>
+      <div class="orb" id="o"><div class="chev"></div></div>
+      <div class="inn">
+        <div class="lbl l100">100%</div>
+        <div class="lbl l50l">50%</div>
+        <div class="lbl l50r">50%</div>
+        <div class="lbl l0">0%</div>
+        <div class="ch" id="c">47.5%</div>
+        <div class="wp" id="w">Выигрыш: 200 ₽</div>
+      </div>
     </div>
     <div class="st-wrap" id="sw"><div class="st" id="s">Пополни баланс, настрой ставку и жми «Апгрейд»</div></div>
     <button class="go" id="g" onclick="spin()">АПГРЕЙД</button>
@@ -142,19 +168,21 @@ function upd(){
   document.querySelectorAll('#rm .btn').forEach(e=>e.classList.toggle('act',md==='m'&&e.textContent==='x'+val));
   document.querySelectorAll('#rc .btn').forEach(e=>e.classList.toggle('actg',md==='c'&&parseInt(e.textContent)===val));
   if(md==='m'){ml=val;ch=+(95/val).toFixed(1)}else{ch=val;ml=+(95/val).toFixed(2)}
-  let d=(ch/100)*360;
-  document.getElementById('r').style.setProperty('--deg',d+'deg');
+  let half=(ch/100)*180;
+  document.getElementById('r').style.setProperty('--half',half+'deg');
   document.getElementById('c').textContent=ch+'%';
   document.getElementById('w').textContent='Выигрыш: '+Math.round(bet*ml)+' ₽';
 }
+  function easeSmooth(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
 function spin(){
   if(sp)return;if(bet<=0)return alert('Введи сумму!');if(bet>bal)return openDep();
   uiSnd(5);sp=1;bal-=bet;sv();document.getElementById('g').disabled=1;
   let st=document.getElementById('s');st.className='st';st.textContent=fast?'Быстрый прокрут...':'Крутим стрелку...';
-  let lim=(ch/100)*360,ang=Math.random()*360,isX10=(ang<=7||ang>=353),ok=ang<=lim,target=(180+ang)%360,sr=rot,d=target-(rot%360);if(d<0)d+=360;
-  let turns=fast?720:1800,dur=fast?1250:3600,tr=rot+turns+d,t0=performance.now(),ls=Math.floor(sr/12);
+  let half=(ch/100)*180,target=Math.random()*360,diff=Math.abs(((target-180+540)%360)-180);
+  let isX10=(diff<=7),ok=(diff<=half),sr=rot,d=target-(rot%360);if(d<0)d+=360;
+  let turns=fast?720:1800,dur=fast?1550:3900,tr=rot+turns+d,t0=performance.now(),ls=Math.floor(sr/12);
   function an(now){
-    let p=Math.min(1,(now-t0)/dur),ease=1-Math.pow(1-p,fast?3:4),cur=sr+(tr-sr)*ease;
+    let p=Math.min(1,(now-t0)/dur),cur=sr+(tr-sr)*easeSmooth(p);
     document.getElementById('o').style.transform='rotate('+cur+'deg)';
     let s=Math.floor(cur/12);if(s!==ls){ls=s;snd(0)}
     if(p<1)requestAnimationFrame(an);
@@ -229,4 +257,3 @@ sv();upd();rAu();
 </script>
 </body>
 </html>
-
