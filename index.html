@@ -28,22 +28,25 @@ header{background:#111624;border-bottom:1px solid var(--b);padding:10px 12px 8px
 .gb{background:#fff;color:#111;border:0}.pp{background:var(--l);border:1px solid var(--b);color:#fff}
 .ava{width:20px;height:20px;border-radius:50%;background:var(--g);color:#000;font-weight:900;font-size:11px;display:flex;align-items:center;justify-content:center}
   .box{max-width:480px;margin:0 auto;padding:12px 14px}
-.card{background:var(--c);border:1px solid var(--b);border-radius:18px;padding:16px 14px;margin-bottom:12px;text-align:center}
+.card{position:relative;background:var(--c);border:1px solid var(--b);border-radius:18px;padding:16px 14px;margin-bottom:12px;text-align:center}
+.sq-btn{position:absolute;top:12px;width:36px;height:36px;border-radius:10px;background:var(--l);border:1px solid var(--b);display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:10;overflow:hidden;box-shadow:0 3px 0 #111622;transition:transform .08s,box-shadow .08s,border-color .2s,background .2s}
+.sq-btn::before{content:"";position:absolute;top:0;left:-100%;width:65%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.22),transparent);transform:skewX(-25deg);animation:shine 3.4s infinite}
+.sq-btn:active{transform:translateY(2px);box-shadow:0 1px 0 #111622}
+.sq-l{left:12px}.sq-r{right:12px}
+.sq-btn.on-g{border-color:var(--g);background:rgba(255,215,0,.16);box-shadow:0 3px 0 #111622,0 0 12px rgba(255,215,0,.28)}
+.sq-btn.on-gr{border-color:var(--gr);background:rgba(34,197,94,.16);box-shadow:0 3px 0 #111622,0 0 12px rgba(34,197,94,.25)}
+.sq-btn.off{opacity:.55}
+.sq-ico{width:19px;height:19px}
 .whl{position:relative;width:276px;height:276px;margin:0 auto 12px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:radial-gradient(circle,#111726 52%,#0a0e17 100%);box-shadow:inset 0 0 22px rgba(0,0,0,.9)}
 .ext-ticks{position:absolute;inset:2px;border-radius:50%;background:repeating-conic-gradient(from -0.6deg,rgba(255,255,255,.18) 0deg 1.2deg,transparent 1.2deg 6deg);-webkit-mask-image:radial-gradient(circle,transparent 118px,#000 119px,#000 131px,transparent 132px);mask-image:radial-gradient(circle,transparent 118px,#000 119px,#000 131px,transparent 132px);pointer-events:none}
-.ext-maj{position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(from -0.8deg,rgba(255,255,255,.42) 0deg 1.6deg,transparent 1.6deg 30deg);-webkit-mask-image:radial-gradient(circle,transparent 116px,#000 117px,#000 136px,transparent 137px);mask-image:radial-gradient(circle,transparent 116px,#000 117px,#000 136px);pointer-events:none}
+.ext-maj{position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(from -0.8deg,rgba(255,255,255,.42) 0deg 1.6deg,transparent 1.6deg 30deg);-webkit-mask-image:radial-gradient(circle,transparent 116px,#000 117px,#000 136px,transparent 137px);mask-image:radial-gradient(circle,transparent 116px,#000 117px,#000 136px,transparent 137px);pointer-events:none}
 .rng{position:absolute;inset:24px;border-radius:50%;--half:85.5deg;background:conic-gradient(from 0deg,#1c2436 0deg calc(180deg - var(--half)),var(--gr) calc(180deg - var(--half)) calc(180deg + var(--half)),#1c2436 calc(180deg + var(--half)) 360deg);transition:--half .45s cubic-bezier(.22,1,.36,1);box-shadow:inset 0 0 14px rgba(0,0,0,.7)}
 .x10-arc{position:absolute;inset:24px;border-radius:50%;background:conic-gradient(from 173deg,#ffd700 0deg 14deg,transparent 14deg 360deg);z-index:2;pointer-events:none;filter:drop-shadow(0 0 6px rgba(255,215,0,.9))}
 .x10-tag{position:absolute;bottom:29px;left:50%;transform:translateX(-50%);background:#ffd700;color:#1a1100;font-size:8px;font-weight:900;padding:1px 4px;border-radius:4px;z-index:5;letter-spacing:.4px;pointer-events:none}
 .inn{position:relative;width:162px;height:162px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#182032,#0c111b 75%);border:2px solid #2b364e;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:4;box-shadow:0 0 20px rgba(0,0,0,.85)}
 .ch{font-size:30px;font-weight:900}.wp{font-size:12px;color:var(--g);font-weight:700;margin-top:3px}
-.lbl{position:absolute;font-size:9px;font-weight:800;color:rgba(255,255,255,.38);z-index:5;pointer-events:none}
-.l100{top:64px;left:50%;transform:translateX(-50%)}
-.l0{bottom:64px;left:50%;transform:translateX(-50%)}
-.l50l{left:63px;top:50%;transform:translateY(-50%)}
-.l50r{right:63px;top:50%;transform:translateY(-50%)}
 .orb{position:absolute;inset:24px;border-radius:50%;z-index:6;pointer-events:none}
-.chev{position:absolute;top:4px;left:50%;transform:translateX(-50%);width:26px;height:20px;background:linear-gradient(135deg,#fff3a1 0%,#ffd700 48%,#d97706 52%,#92400e 100%);clip-path:polygon(50% 0%,100% 100%,50% 74%,0% 100%);filter:drop-shadow(0 2px 5px rgba(0,0,0,.95))}
+.chev{position:absolute;top:2px;left:50%;transform:translateX(-50%);width:24px;height:30px;background:linear-gradient(90deg,#fff3a1 0%,#ffd700 49.5%,#b45309 50.5%,#78350f 100%);clip-path:polygon(50% 0%,100% 100%,50% 78%,0% 100%);filter:drop-shadow(0 0 1px #090d16) drop-shadow(0 4px 6px rgba(0,0,0,.95))}
 .st-wrap{position:relative;min-height:24px;margin-bottom:12px;display:flex;align-items:center;justify-content:center}
 .st{font-weight:800;font-size:14px;position:relative;z-index:2}
 .win{color:var(--gr);text-shadow:0 0 12px rgba(34,197,94,.5)}.lose{color:var(--r)}
@@ -54,12 +57,13 @@ header{background:#111624;border-bottom:1px solid var(--b);padding:10px 12px 8px
 @keyframes shine{0%{left:-100%}35%,100%{left:160%}}
 .go:active{transform:translateY(3px);box-shadow:0 2px 0 #14532d,0 4px 10px rgba(34,197,94,.25)}
 .go:disabled{opacity:.5;cursor:not-allowed;transform:none}
-.spd-row{display:flex;gap:8px;margin-top:10px}
-.spd{flex:1;background:var(--l);border:1px solid var(--b);color:var(--m);padding:9px;border-radius:9px;font-size:12px;font-weight:800;cursor:pointer;box-shadow:0 3px 0 #111622;transition:transform .08s,box-shadow .08s,border-color .2s}
-.spd:active{transform:translateY(2px);box-shadow:0 1px 0 #111622}
-.spd.act{border-color:var(--gr);color:var(--gr);background:rgba(34,197,94,.12)}
 .grp{text-align:left;margin-bottom:12px}.grp label{display:flex;justify-content:space-between;font-size:12px;color:var(--m);margin-bottom:5px;font-weight:600}
 input{width:100%;background:#0b0f18;border:1px solid var(--b);border-radius:10px;padding:11px;color:#fff;font-size:15px;font-weight:800;outline:0}
+.bet-join{display:flex;align-items:stretch}
+.bet-join input{flex:1;min-width:0;border-radius:10px 0 0 10px;border-right:0}
+.max-btn{position:relative;overflow:hidden;background:linear-gradient(180deg,rgba(255,215,0,.22),rgba(217,119,6,.16));border:1.5px solid var(--g);border-radius:0 10px 10px 0;color:var(--g);padding:0 13px;font-size:12px;font-weight:900;letter-spacing:.3px;cursor:pointer;white-space:nowrap;box-shadow:inset 0 0 10px rgba(255,215,0,.22);transition:transform .08s,background .15s}
+.max-btn::before{content:"";position:absolute;top:0;left:-100%;width:60%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,215,0,.38),transparent);transform:skewX(-25deg);animation:shine 3.2s infinite}
+.max-btn:active{transform:scale(.97);background:rgba(255,215,0,.3)}
 .row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .btn{background:var(--l);border:1px solid var(--b);color:#fff;padding:10px;border-radius:10px;font-weight:700;cursor:pointer;box-shadow:0 3px 0 #111622;transition:transform .08s,box-shadow .08s,border-color .2s}
 .btn:active{transform:translateY(2px);box-shadow:0 1px 0 #111622}
@@ -96,6 +100,18 @@ input{width:100%;background:#0b0f18;border:1px solid var(--b);border-radius:10px
 </header>
 <div class="box">
   <div class="card">
+    <button type="button" class="sq-btn sq-l" id="fbtn" onclick="uiSnd(3);togFast()" title="Fast-режим">
+      <svg class="sq-ico" viewBox="0 0 24 24" fill="none">
+        <path d="M13 2L4 14H11.5L10.5 22L20 10H12.5L13 2Z" fill="#ffffff"/>
+      </svg>
+    </button>
+    <button type="button" class="sq-btn sq-r on-gr" id="sbtn" onclick="togMute()" title="Звук стрелки">
+      <svg class="sq-ico" id="sico" viewBox="0 0 24 24" fill="none">
+        <path d="M11 5L6 9H2V15H6L11 19V5Z" fill="#ffffff"/>
+        <path d="M15.5 8.5C16.8 9.8 16.8 14.2 15.5 15.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M18.5 5.5C21 8 21 16 18.5 18.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+    </button>
     <div class="whl">
       <div class="ext-ticks"></div>
       <div class="ext-maj"></div>
@@ -104,23 +120,21 @@ input{width:100%;background:#0b0f18;border:1px solid var(--b);border-radius:10px
       <div class="x10-tag">X10</div>
       <div class="orb" id="o"><div class="chev"></div></div>
       <div class="inn">
-        <div class="lbl l100">100%</div>
-        <div class="lbl l50l">50%</div>
-        <div class="lbl l50r">50%</div>
-        <div class="lbl l0">0%</div>
         <div class="ch" id="c">47.5%</div>
         <div class="wp" id="w">Выигрыш: 200 ₽</div>
       </div>
     </div>
     <div class="st-wrap" id="sw"><div class="st" id="s">Пополни баланс, настрой ставку и жми «Апгрейд»</div></div>
     <button class="go" id="g" onclick="spin()">АПГРЕЙД</button>
-    <div class="spd-row">
-      <button class="spd act" id="sp0" onclick="uiSnd(3);setSpd(0)">Обычный прокрут</button>
-      <button class="spd" id="sp1" onclick="uiSnd(3);setSpd(1)">⚡ Fast-режим</button>
-    </div>
   </div>
   <div class="card">
-    <div class="grp"><label><span>Сумма для апгрейда</span><span style="color:var(--g);cursor:pointer" onclick="uiSnd(4);setB(bal)">Макс</span></label><input type="number" id="in" value="100" oninput="bet=Math.max(0,Math.floor(+this.value||0));upd()"></div>
+    <div class="grp">
+      <label><span>Сумма для апгрейда</span></label>
+      <div class="bet-join">
+        <input type="number" id="in" value="100" oninput="bet=Math.max(0,Math.floor(+this.value||0));upd()">
+        <button type="button" class="max-btn" onclick="uiSnd(1);setB(bal)">Весь баланс</button>
+      </div>
+    </div>
     <div class="grp"><label><span>Множитель</span></label><div class="row" id="rm"><button class="btn act" onclick="uiSnd(1);setM(2)">x2</button><button class="btn" onclick="uiSnd(1);setM(3)">x3</button><button class="btn" onclick="uiSnd(1);setM(10)">x10</button></div></div>
     <div class="grp" style="margin:0"><label><span>Или шанс победы</span></label><div class="row" id="rc"><button class="btn" onclick="uiSnd(2);setC(30)">30%</button><button class="btn" onclick="uiSnd(2);setC(50)">50%</button><button class="btn" onclick="uiSnd(2);setC(75)">75%</button></div></div>
   </div>
@@ -128,7 +142,7 @@ input{width:100%;background:#0b0f18;border:1px solid var(--b);border-radius:10px
 <div class="mod" id="md" onclick="if(event.target===this)cl()"><div class="mb" id="mc"></div></div>
 <script>
 const PASS='2255',PH='+7 (952) 102-86-95',RAW='89521028695';
-let bal=Number(localStorage.getItem('ng_b2'))||0,usr=JSON.parse(localStorage.getItem('ng_u')||'null'),reqs=JSON.parse(localStorage.getItem('ng_rq')||'[]'),wreqs=JSON.parse(localStorage.getItem('ng_wq')||'[]'),bet=100,md='m',val=2,ch=47.5,ml=2,sp=0,rot=0,fast=0,ac=null;
+let bal=Number(localStorage.getItem('ng_b2'))||0,usr=JSON.parse(localStorage.getItem('ng_u')||'null'),reqs=JSON.parse(localStorage.getItem('ng_rq')||'[]'),wreqs=JSON.parse(localStorage.getItem('ng_wq')||'[]'),bet=100,md='m',val=2,ch=47.5,ml=2,sp=0,rot=0,fast=0,muted=Number(localStorage.getItem('ng_mt'))||0,ac=null;
 function vib(ms){try{if(navigator.vibrate)navigator.vibrate(ms)}catch(e){}}
 function tone(f,tp,d,dl,v){if(!ac)ac=new(window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();let n=ac.currentTime+dl,o=ac.createOscillator(),g=ac.createGain();o.type=tp;o.frequency.setValueAtTime(f,n);g.gain.setValueAtTime(v||.16,n);g.gain.exponentialRampToValueAtTime(.001,n+d);o.connect(g);g.connect(ac.destination);o.start(n);o.stop(n+d+.01)}
 function uiSnd(k){
@@ -141,7 +155,7 @@ function uiSnd(k){
     else if(k===5){tone(320,'triangle',.09,0,.2);tone(640,'sine',.12,.05,.18);vib(30)}
   }catch(e){}
 }
-function snd(t){try{if(t===0)tone(680,'triangle',.035,0,.16);else if(t===1){tone(523,'sine',.25,0,.2);tone(659,'sine',.25,.08,.2);tone(784,'sine',.3,.16,.2);tone(1046,'sine',.35,.24,.22);vib(30)}else{tone(210,'sawtooth',.25,0,.15);tone(155,'sawtooth',.3,.15,.15);vib(80)}}catch(e){}}
+function snd(t){if(muted)return;try{if(t===0)tone(680,'triangle',.035,0,.16);else if(t===1){tone(523,'sine',.25,0,.2);tone(659,'sine',.25,.08,.2);tone(784,'sine',.3,.16,.2);tone(1046,'sine',.35,.24,.22);vib(30)}else{tone(210,'sawtooth',.25,0,.15);tone(155,'sawtooth',.3,.15,.15);vib(80)}}catch(e){}}
 function fireworks(big){
   let box=document.getElementById('sw'),cols=big?['#ffd700','#fff3a1','#f59e0b','#22c55e']:['#ffd700','#22c55e','#4ade80','#fff'],cnt=big?34:20;
   for(let i=0;i<cnt;i++){
@@ -160,7 +174,13 @@ function sv(){
   let tot=reqs.length+wreqs.filter(w=>!w.paid).length,g=document.getElementById('bg');
   g.style.display=tot?'inline-block':'none';g.textContent=tot;
 }
-function setSpd(f){if(!sp){fast=f;document.getElementById('sp0').classList.toggle('act',!f);document.getElementById('sp1').classList.toggle('act',!!f)}}
+function togFast(){if(!sp){fast=fast?0:1;document.getElementById('fbtn').classList.toggle('on-g',!!fast)}}
+function rSnd(){
+  let b=document.getElementById('sbtn'),ic=document.getElementById('sico');
+  b.classList.toggle('on-gr',!muted);b.classList.toggle('off',!!muted);
+  ic.innerHTML=muted?'<path d="M11 5L6 9H2V15H6L11 19V5Z" fill="#94a3b8"/><path d="M22 9L16 15M16 9L22 15" stroke="#ef4444" stroke-width="2.2" stroke-linecap="round"/>':'<path d="M11 5L6 9H2V15H6L11 19V5Z" fill="#ffffff"/><path d="M15.5 8.5C16.8 9.8 16.8 14.2 15.5 15.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M18.5 5.5C21 8 21 16 18.5 18.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>';
+}
+function togMute(){muted=muted?0:1;localStorage.setItem('ng_mt',muted);rSnd();if(!muted)uiSnd(3);else vib(14)}
 function setB(v){if(!sp){bet=Math.max(1,Math.floor(v));document.getElementById('in').value=bet;upd()}}
 function setM(m){if(!sp){md='m';val=m;upd()}}
 function setC(c){if(!sp){md='c';val=c;upd()}}
@@ -190,7 +210,7 @@ function spin(){
       rot=tr;sp=0;document.getElementById('g').disabled=0;
       if(isX10){let w=Math.round(bet*10);bal+=w;sv();snd(1);st.className='st win';st.textContent='ДЖЕКПОТ X10! +'+w+' ₽';fireworks(1)}
       else if(ok){let w=Math.round(bet*ml);bal+=w;sv();snd(1);st.className='st win';st.textContent='ПОБЕДА! +'+w+' ₽';fireworks(0)}
-      else{snd(2);st.className='st lose';st.textContent='НЕ ПОВЕЗЛО! Мимо зелёной зоны'}
+      else{snd(2);st.className='st lose';st.textContent='НЕ ПОВЕЗЛО!'}
     }
   }
   requestAnimationFrame(an);
@@ -253,7 +273,7 @@ function subW(){
 function confW(id){wreqs=wreqs.filter(w=>w.id!==id);sv();snd(1);oPr();let st=document.getElementById('s');st.className='st win';st.textContent='Перевод получен и подтверждён!'}
 function out(){usr=null;localStorage.setItem('ng_u','null');rAu();cl()}
 function cl(){document.getElementById('md').classList.remove('show')}
-sv();upd();rAu();
+sv();upd();rAu();rSnd();
 </script>
 </body>
 </html>
