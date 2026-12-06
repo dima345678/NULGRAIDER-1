@@ -4,55 +4,56 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>NULGRAIDER</title>
+<script src="https://jsdelivr.net"></script>
 <style>
 @property --half { syntax: '<angle>'; inherits: false; initial-value: 85.5deg; }
-:root{--bg:#0b0e15;--c:#131824;--l:#1c2333;--b:#273147;--g:#ffd700;--gr:#22c55e;--r:#ef4444;--m:#94a3b8}
+:root{--bg:#e4f1ff;--c:#f5faff;--l:#dcecff;--b:#b6d4f8;--g:#f59e0b;--gr:#16a34a;--r:#ef4444;--m:#526b8c;--tx:#0f2342}
 *{box-sizing:border-box;margin:0;padding:0;font-family:sans-serif;-webkit-tap-highlight-color:transparent}
-body{background:#0b0e15;color:#f8fafc;min-height:100vh;padding-bottom:24px;overflow-x:hidden}
-header{background:#111624;border-bottom:1px solid var(--b);padding:10px 12px 4px}
-.top-brand{display:flex;align-items:center;justify-content:center;gap:9px;margin:2px 0 14px}
-.w-ico{width:28px;height:28px;filter:drop-shadow(0 0 10px rgba(255,215,0,.55))}
-.logo{font-size:25px;font-weight:900;letter-spacing:1.4px}.nul{color:var(--g)}.grd{color:#fff}
+body{background:linear-gradient(180deg,#eef6ff 0%,#d9ebff 100%);color:var(--tx);min-height:100vh;padding-bottom:24px;overflow-x:hidden}
+header{background:rgba(245,250,255,.92);border-bottom:1.5px solid var(--b);padding:10px 12px 5px}
+.top-brand{display:flex;align-items:center;justify-content:center;gap:9px;margin:2px 0 13px}
+.w-ico{width:28px;height:28px;filter:drop-shadow(0 2px 6px rgba(245,158,11,.35))}
+.logo{font-size:25px;font-weight:900;letter-spacing:1.4px}.nul{color:#f59e0b}.grd{color:#0f2342}
 .hr{display:flex;align-items:center;justify-content:space-between;gap:5px;flex-wrap:nowrap}
 .hl{display:flex;align-items:center;gap:5px;min-width:0}
-.bw{display:flex;align-items:center;gap:5px;background:var(--l);padding:3px 5px 3px 8px;border-radius:10px;border:1px solid var(--b);min-width:0}
-.bal{font-weight:800;font-size:12px;color:var(--gr);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:95px}
+.bw{display:flex;align-items:center;gap:5px;background:var(--l);padding:3px 5px 3px 9px;border-radius:10px;border:1px solid var(--b);min-width:0}
+.bal{font-weight:900;font-size:12px;color:#0284c7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:95px}
 .db{background:linear-gradient(180deg,#26b981,#15803d);color:#fff;border:1px solid #34d399;border-radius:7px;padding:5px 8px;font-weight:800;font-size:11px;cursor:pointer;display:flex;align-items:center;gap:4px;white-space:nowrap;box-shadow:0 2px 0 #064e3b;transition:transform .08s}
 .db:active{transform:translateY(2px);box-shadow:none}
 .plus-b{display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;border-radius:4px;background:rgba(255,255,255,.22);font-size:12px;font-weight:900;line-height:1}
-.ab{background:#232c40;color:var(--g);border:1px solid #394663;border-radius:9px;padding:6px 8px;font-weight:800;font-size:11px;cursor:pointer;position:relative;white-space:nowrap;box-shadow:0 2px 0 #151b29;transition:transform .08s}
+.ab{background:#dbeafe;color:#1d4ed8;border:1px solid #93c5fd;border-radius:9px;padding:6px 8px;font-weight:800;font-size:11px;cursor:pointer;position:relative;white-space:nowrap;box-shadow:0 2px 0 #bfdbfe;transition:transform .08s}
 .ab:active{transform:translateY(2px);box-shadow:none}
 .bdg{position:absolute;top:-5px;right:-5px;background:var(--r);color:#fff;font-size:10px;padding:1px 5px;border-radius:9px}
-.gb{display:flex;align-items:center;gap:4px;border-radius:9px;padding:6px 9px;font-weight:800;font-size:11px;cursor:pointer;background:#fff;color:#111;border:0;white-space:nowrap;box-shadow:0 2px 0 #151b29}
-.pp{width:32px;height:32px;padding:0;border-radius:50%;background:var(--l);border:1.5px solid var(--g);display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;box-shadow:0 2px 0 #151b29;transition:transform .08s}
-.pp:active{transform:translateY(2px);box-shadow:none}
-.ava{width:24px;height:24px;border-radius:50%;background:var(--g);color:#000;font-weight:900;font-size:13px;display:flex;align-items:center;justify-content:center}
-
-  .box{max-width:480px;margin:0 auto;padding:5px 14px 12px}
-.card{position:relative;background:var(--c);border:1px solid var(--b);border-radius:18px;padding:16px 14px;margin-bottom:12px;text-align:center}
-.sq-btn{position:absolute;top:12px;width:36px;height:36px;border-radius:10px;background:var(--l);border:1.5px solid rgba(255,255,255,.85);display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:10;box-shadow:0 3px 0 #111622;transition:transform .08s,box-shadow .08s,background .2s,border-color .2s,opacity .2s}
-.sq-btn:active{transform:translateY(2px);box-shadow:0 1px 0 #111622}
+.menu-btn{width:36px;height:36px;border-radius:10px;background:rgba(28,35,51,.92);backdrop-filter:blur(6px);border:1.5px solid rgba(255,255,255,.9);display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;box-shadow:0 3px 0 #0f172a,inset 0 1px 1px rgba(255,255,255,.25);transition:transform .08s,box-shadow .08s}
+.menu-btn:active{transform:translateY(2px);box-shadow:0 1px 0 #0f172a}
+.ava{width:24px;height:24px;border-radius:50%;background:linear-gradient(135deg,#0284c7,#38bdf8);color:#fff;font-weight:900;font-size:13px;display:flex;align-items:center;justify-content:center}
+  .box{max-width:480px;margin:0 auto;padding:6px 14px 12px}
+.card{position:relative;background:var(--c);border:1.5px solid var(--b);border-radius:18px;padding:16px 14px;margin-bottom:12px;text-align:center;box-shadow:0 8px 24px rgba(14,116,144,.08)}
+.sq-btn{position:absolute;top:12px;width:36px;height:36px;border-radius:10px;background:#1c2333;border:1.5px solid #ffffff;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:10;box-shadow:0 3px 0 #0f172a;transition:transform .08s,box-shadow .08s,background .2s,opacity .2s}
+.sq-btn:active{transform:translateY(2px);box-shadow:0 1px 0 #0f172a}
 .sq-l{left:12px}.sq-r{right:12px}
-.sq-btn.act-w{background:rgba(255,255,255,.16);border-color:#ffffff}
-.sq-btn.off{border-color:rgba(255,255,255,.28);opacity:.6}
+.sq-btn.act-w{background:#27344d;border-color:#ffffff}
+.sq-btn.off{opacity:.55}
 .sq-ico{width:19px;height:19px}
-.whl{position:relative;width:276px;height:276px;margin:0 auto 12px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:radial-gradient(circle,#111726 52%,#0a0e17 100%);box-shadow:inset 0 0 22px rgba(0,0,0,.9)}
-.ext-ticks{position:absolute;inset:2px;border-radius:50%;background:repeating-conic-gradient(from -0.6deg,rgba(255,255,255,.18) 0deg 1.2deg,transparent 1.2deg 6deg);-webkit-mask-image:radial-gradient(circle,transparent 118px,#000 119px,#000 128px,transparent 129px);mask-image:radial-gradient(circle,transparent 118px,#000 119px,#000 128px,transparent 129px);pointer-events:none}
-.ext-maj{position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(from -0.8deg,rgba(255,255,255,.45) 0deg 1.6deg,transparent 1.6deg 30deg);-webkit-mask-image:radial-gradient(circle,transparent 117px,#000 118px,#000 132px,transparent 133px);mask-image:radial-gradient(circle,transparent 117px,#000 118px,#000 132px,transparent 133px);pointer-events:none}
-.rng{position:absolute;inset:24px;border-radius:50%;--half:85.5deg;background:conic-gradient(from 0deg,#1c2436 0deg calc(180deg - var(--half)),var(--gr) calc(180deg - var(--half)) calc(180deg + var(--half)),#1c2436 calc(180deg + var(--half)) 360deg);transition:--half .45s cubic-bezier(.22,1,.36,1);box-shadow:inset 0 0 14px rgba(0,0,0,.7)}
-.mys-arc{position:absolute;inset:24px;border-radius:50%;background:conic-gradient(from 172deg,#ffd700 0deg 1.5deg,#070a10 1.5deg 14.5deg,#ffd700 14.5deg 16deg,transparent 16deg 360deg);z-index:3;pointer-events:none;filter:drop-shadow(0 0 10px rgba(255,215,0,.95)) drop-shadow(0 0 18px rgba(255,215,0,.6));transition:opacity .35s}
-.mys-tag{position:absolute;bottom:27px;left:50%;transform:translateX(-50%);background:#070a10;border:1.5px solid #ffd700;color:#ffd700;font-size:11px;font-weight:900;width:19px;height:19px;border-radius:50%;display:flex;align-items:center;justify-content:center;z-index:5;box-shadow:0 0 12px rgba(255,215,0,.95),inset 0 0 6px rgba(255,215,0,.45);pointer-events:none;transition:opacity .35s}
+.whl{position:relative;width:276px;height:276px;margin:0 auto 12px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:radial-gradient(circle,#ffffff 52%,#dbeafe 100%);border:2px solid #bfdbfe;box-shadow:inset 0 0 18px rgba(56,189,248,.18),0 6px 20px rgba(14,116,144,.12)}
+.ext-ticks{position:absolute;inset:2px;border-radius:50%;background:repeating-conic-gradient(from -0.6deg,rgba(15,35,66,.22) 0deg 1.2deg,transparent 1.2deg 6deg);-webkit-mask-image:radial-gradient(circle,transparent 118px,#000 119px,#000 128px,transparent 129px);mask-image:radial-gradient(circle,transparent 118px,#000 119px,#000 128px,transparent 129px);pointer-events:none}
+.ext-maj{position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(from -0.8deg,rgba(15,35,66,.5) 0deg 1.6deg,transparent 1.6deg 30deg);-webkit-mask-image:radial-gradient(circle,transparent 117px,#000 118px,#000 132px,transparent 133px);mask-image:radial-gradient(circle,transparent 117px,#000 118px,#000 132px,transparent 133px);pointer-events:none}
+.rng{position:absolute;inset:24px;border-radius:50%;--half:85.5deg;background:conic-gradient(from 0deg,#d8e9ff 0deg calc(180deg - var(--half)),#bae6fd calc(180deg - var(--half)),#38bdf8 calc(180deg - var(--half)*0.55),#1e3a8a 180deg,#38bdf8 calc(180deg + var(--half)*0.55),#bae6fd calc(180deg + var(--half)),#d8e9ff calc(180deg + var(--half)) 360deg);transition:--half .45s cubic-bezier(.22,1,.36,1);box-shadow:inset 0 0 12px rgba(15,35,66,.16)}
+.mys-arc{position:absolute;inset:24px;border-radius:50%;background:conic-gradient(from 168deg,transparent 0deg,#ff8c00 3deg,#ffd700 7deg,#140c02 8deg 16deg,#ffd700 17deg,#ff8c00 21deg,transparent 24deg 360deg);z-index:3;pointer-events:none;filter:drop-shadow(0 0 10px rgba(255,165,0,.95)) drop-shadow(0 0 18px rgba(255,215,0,.75));transition:opacity .35s;animation:mysglow 1.8s infinite ease-in-out}
+.mys-tag{position:absolute;bottom:25px;left:50%;transform:translateX(-50%);background:#140c02;border:1.5px solid #ffd700;color:#ffd700;font-size:12px;font-weight:900;width:21px;height:21px;border-radius:6px;display:flex;align-items:center;justify-content:center;z-index:5;box-shadow:0 0 12px rgba(255,180,0,.95),inset 0 0 6px rgba(255,215,0,.45);pointer-events:none;transition:opacity .35s;animation:myspulse 1.5s infinite ease-in-out}
+@keyframes mysglow{0%,100%{filter:drop-shadow(0 0 8px rgba(255,165,0,.85))}50%{filter:drop-shadow(0 0 16px rgba(255,215,0,1))}}
+@keyframes myspulse{0%,100%{transform:translateX(-50%) scale(1)}50%{transform:translateX(-50%) scale(1.14)}}
 .mys-hide{opacity:0!important}
-.inn{position:relative;width:162px;height:162px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#182032,#0c111b 75%);border:2px solid #2b364e;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:4;box-shadow:0 0 20px rgba(0,0,0,.85)}
-.ch{font-size:30px;font-weight:900}.wp{font-size:12px;color:var(--g);font-weight:700;margin-top:3px}
+.inn{position:relative;width:162px;height:162px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#ffffff,#e6f2ff 80%);border:2px solid #93c5fd;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:4;box-shadow:0 4px 16px rgba(14,116,144,.16)}
+.ch{font-size:30px;font-weight:900;color:#0f2342}.wp{font-size:12px;color:#0284c7;font-weight:800;margin-top:3px}
 .orb{position:absolute;inset:24px;border-radius:50%;z-index:6;pointer-events:none}
-.chev{position:absolute;top:2px;left:50%;transform:translateX(-50%);width:28px;height:26px;background:linear-gradient(90deg,#fffb99 0%,#ffe600 49.5%,#eab308 50.5%,#ca8a04 100%);clip-path:polygon(0% 0%,50% 28%,100% 0%,50% 100%);filter:drop-shadow(0 0 1.5px #070a10) drop-shadow(0 4px 7px rgba(0,0,0,.95))}
+.chev{position:absolute;top:-5px;left:50%;transform:translateX(-50%);width:30px;height:28px;background:linear-gradient(90deg,#fff3a1 0%,#ffd700 49.5%,#d97706 50.5%,#92400e 100%);clip-path:polygon(0% 0%,50% 26%,100% 0%,50% 100%);filter:drop-shadow(0 0 1.5px #0f2342) drop-shadow(0 4px 6px rgba(15,35,66,.5))}
 .st-wrap{position:relative;min-height:24px;margin-bottom:12px;display:flex;align-items:center;justify-content:center}
-.st{font-weight:800;font-size:14px;position:relative;z-index:2}
-.win{color:var(--gr);text-shadow:0 0 12px rgba(34,197,94,.5)}.lose{color:var(--r)}
+.st{font-weight:800;font-size:14px;position:relative;z-index:2;color:#334e75}
+.win{color:#16a34a;text-shadow:0 0 10px rgba(22,163,74,.25)}.lose{color:var(--r)}
 .spark{position:absolute;width:6px;height:6px;border-radius:50%;pointer-events:none;z-index:10;animation:boom .85s ease-out forwards}
 @keyframes boom{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--tx),var(--ty)) scale(0);opacity:0}}
-.go{position:relative;width:100%;height:50px;border:1px solid #86efac;border-radius:13px;background:linear-gradient(180deg,#4ade80 0%,#22c55e 55%,#16a34a 100%);color:#031a0b;font-size:16px;font-weight:900;letter-spacing:1.2px;cursor:pointer;box-shadow:0 5px 0 #14532d,0 8px 20px rgba(34,197,94,.3),inset 0 1px 1px rgba(255,255,255,.65);transition:transform .08s,box-shadow .08s;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.go{position:relative;width:100%;height:50px;border:1px solid #86efac;border-radius:13px;background:linear-gradient(180deg,#4ade80 0%,#22c55e 55%,#16a34a 100%);color:#031a0b;font-size:16px;font-weight:900;letter-spacing:1.2px;cursor:pointer;box-shadow:0 5px 0 #14532d,0 8px 20px rgba(34,197,94,.28),inset 0 1px 1px rgba(255,255,255,.65);transition:transform .08s,box-shadow .08s;overflow:hidden;display:flex;align-items:center;justify-content:center}
 .go::before{content:"";position:absolute;top:0;left:-100%;width:60%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-25deg);animation:shine 3s infinite}
 @keyframes shine{0%{left:-100%}35%,100%{left:160%}}
 .go:active{transform:translateY(3px);box-shadow:0 2px 0 #14532d,0 4px 10px rgba(34,197,94,.25)}
@@ -62,50 +63,53 @@ header{background:#111624;border-bottom:1px solid var(--b);padding:10px 12px 4px
 .dots i:nth-child(1){animation-delay:-0.32s}
 .dots i:nth-child(2){animation-delay:-0.16s}
 @keyframes dotb{0%,80%,100%{transform:scale(.45);opacity:.4}40%{transform:scale(1.15);opacity:1}}
-.grp{text-align:left;margin-bottom:12px}.grp label{display:flex;justify-content:space-between;font-size:12px;color:var(--m);margin-bottom:5px;font-weight:600}
-input{width:100%;background:#0b0f18;border:1px solid var(--b);border-radius:10px;padding:11px;color:#fff;font-size:15px;font-weight:800;outline:0}
+  .grp{text-align:left;margin-bottom:12px}.grp label{display:flex;justify-content:space-between;font-size:12px;color:var(--m);margin-bottom:5px;font-weight:700}
+input{width:100%;background:#ffffff;border:1.5px solid var(--b);border-radius:10px;padding:11px;color:var(--tx);font-size:15px;font-weight:800;outline:0}
 .bet-join{display:flex;align-items:stretch}
 .bet-join input{flex:1;min-width:0;border-radius:10px 0 0 10px;border-right:0}
-.max-btn{position:relative;overflow:hidden;background:linear-gradient(180deg,rgba(255,215,0,.22),rgba(217,119,6,.16));border:1.5px solid var(--g);border-radius:0 10px 10px 0;color:var(--g);padding:0 13px;font-size:12px;font-weight:900;letter-spacing:.3px;cursor:pointer;white-space:nowrap;box-shadow:inset 0 0 10px rgba(255,215,0,.22);transition:transform .08s,background .15s}
-.max-btn::before{content:"";position:absolute;top:0;left:-100%;width:60%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,215,0,.38),transparent);transform:skewX(-25deg);animation:shine 3.2s infinite}
-.max-btn:active{transform:scale(.97);background:rgba(255,215,0,.3)}
+.max-btn{position:relative;overflow:hidden;background:linear-gradient(180deg,#e0f2fe,#bae6fd);border:1.5px solid #38bdf8;border-radius:0 10px 10px 0;color:#0369a1;padding:0 13px;font-size:12px;font-weight:900;letter-spacing:.3px;cursor:pointer;white-space:nowrap;transition:transform .08s,background .15s}
+.max-btn:active{transform:scale(.97);background:#7dd3fc}
 .row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.btn{background:var(--l);border:1px solid var(--b);color:#fff;padding:10px;border-radius:10px;font-weight:700;cursor:pointer;box-shadow:0 3px 0 #111622;transition:transform .08s,box-shadow .08s,border-color .2s}
-.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #111622}
-.btn.act{border-color:var(--g);color:var(--g);background:rgba(255,215,0,.15)}
-.btn.actg{border-color:var(--gr);color:var(--gr);background:rgba(34,197,94,.15)}
-.mod{display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:50;align-items:center;justify-content:center;padding:14px}
+.btn{background:#e6f2ff;border:1.5px solid #bfdbfe;color:#1e3a8a;padding:10px;border-radius:10px;font-weight:800;cursor:pointer;box-shadow:0 3px 0 #bfdbfe;transition:transform .08s,box-shadow .08s,border-color .2s,background .2s}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #bfdbfe}
+.btn.act{border-color:#0284c7;color:#ffffff;background:linear-gradient(180deg,#38bdf8,#0284c7);box-shadow:0 3px 0 #0369a1}
+.btn.actg{border-color:#2563eb;color:#ffffff;background:linear-gradient(180deg,#60a5fa,#2563eb);box-shadow:0 3px 0 #1d4ed8}
+.mod{display:none;position:fixed;inset:0;background:rgba(15,35,66,.55);backdrop-filter:blur(4px);z-index:50;align-items:center;justify-content:center;padding:14px}
 .mod.show{display:flex}
-.mb{position:relative;background:var(--c);border:1px solid var(--b);border-radius:18px;padding:22px 18px;width:100%;max-width:380px;text-align:center;max-height:90vh;overflow-y:auto;box-shadow:0 18px 45px rgba(0,0,0,.8)}
-.mb h3{margin-bottom:6px;font-size:18px}.mb p{font-size:12px;color:var(--m);margin-bottom:12px}.mb input{margin-bottom:8px}
-.x-cl{position:absolute;top:14px;right:14px;width:30px;height:30px;border-radius:8px;background:var(--l);border:1px solid var(--b);color:var(--m);font-weight:900;font-size:14px;cursor:pointer}
-.rb{background:#0d111a;border:1px solid var(--b);border-radius:9px;padding:9px 11px;font-size:13px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;text-align:left}
-.cb{background:var(--g);color:#000;border:0;border-radius:6px;padding:5px 9px;font-weight:800;font-size:11px;cursor:pointer}
+.mb{position:relative;background:#f5faff;border:1.5px solid #93c5fd;border-radius:18px;padding:22px 18px;width:100%;max-width:380px;text-align:center;max-height:90vh;overflow-y:auto;box-shadow:0 18px 45px rgba(15,35,66,.25);color:var(--tx)}
+.mb h3{margin-bottom:6px;font-size:18px;color:#0f2342}.mb p{font-size:12px;color:var(--m);margin-bottom:12px}.mb input{margin-bottom:8px}
+.x-cl{position:absolute;top:14px;right:14px;width:30px;height:30px;border-radius:8px;background:#e0f2fe;border:1px solid #93c5fd;color:#0369a1;font-weight:900;font-size:14px;cursor:pointer}
+.rb{background:#ffffff;border:1.5px solid var(--b);border-radius:9px;padding:9px 11px;font-size:13px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;text-align:left}
+.cb{background:#0284c7;color:#fff;border:0;border-radius:6px;padding:6px 10px;font-weight:800;font-size:11px;cursor:pointer}
 .ma{display:flex;gap:8px;margin-top:8px}.ma button{flex:1;padding:11px;border:0;border-radius:9px;font-weight:800;cursor:pointer}
-.ri{background:#0d111a;border:1px solid var(--b);border-radius:10px;padding:10px;margin-bottom:8px;font-size:13px;text-align:left}
+.ri{background:#ffffff;border:1.5px solid var(--b);border-radius:10px;padding:10px;margin-bottom:8px;font-size:13px;text-align:left}
 .p-sec{margin-top:16px;text-align:left}
-.p-lbl{font-size:11px;color:var(--m);font-weight:700;margin-bottom:6px;text-transform:uppercase;letter-spacing:.5px}
-.p-bal{background:#0d111a;border:1px solid var(--b);border-radius:13px;padding:15px;text-align:center}
+.p-lbl{font-size:11px;color:var(--m);font-weight:800;margin-bottom:6px;text-transform:uppercase;letter-spacing:.5px}
+.p-bal{background:#ffffff;border:1.5px solid var(--b);border-radius:13px;padding:15px;text-align:center}
 .promo-row{display:flex;gap:8px}
-.promo-row input{margin-bottom:0;border:1.5px solid rgba(255,255,255,.85);background:#0b0f18;font-size:13px;padding:11px 12px;text-transform:uppercase}
-.promo-row button{border:1.5px solid rgba(255,255,255,.85);background:var(--l);color:#fff;border-radius:10px;padding:0 15px;font-weight:800;font-size:12px;cursor:pointer;white-space:nowrap;transition:transform .08s}
+.promo-row input{margin-bottom:0;border:1.5px solid #38bdf8;background:#ffffff;font-size:13px;padding:11px 12px;text-transform:uppercase}
+.promo-row button{border:1.5px solid #0284c7;background:#0284c7;color:#fff;border-radius:10px;padding:0 15px;font-weight:800;font-size:12px;cursor:pointer;white-space:nowrap;transition:transform .08s}
 .promo-row button:active{transform:scale(.96)}
-.p-msg{background:rgba(34,197,94,.14);border:1.5px solid var(--gr);color:var(--gr);border-radius:11px;padding:11px 12px;font-size:13px;font-weight:800;margin-top:12px;line-height:1.4}
-.rig-btn{width:100%;padding:12px;border-radius:11px;background:#0d111a;border:1.5px solid var(--b);color:var(--m);font-weight:800;font-size:13px;cursor:pointer;margin:8px 0 12px;transition:all .15s}
-.rig-btn.on{border:2px solid var(--g);color:var(--g);background:rgba(255,215,0,.14);box-shadow:0 0 16px rgba(255,215,0,.28)}
+.p-msg{background:#dcfce7;border:1.5px solid #22c55e;color:#15803d;border-radius:11px;padding:11px 12px;font-size:13px;font-weight:800;margin-top:12px;line-height:1.4}
+.rig-btn{width:100%;padding:12px;border-radius:11px;background:#ffffff;border:1.5px solid var(--b);color:var(--m);font-weight:800;font-size:13px;cursor:pointer;margin:8px 0 12px;transition:all .15s}
+.rig-btn.on{border:2px solid #f59e0b;color:#b45309;background:#fef3c7;box-shadow:0 0 14px rgba(245,158,11,.3)}
 .adm-pgrid{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:6px}
 .adm-pgrid input{margin-bottom:0;padding:9px 10px;font-size:13px}
+.inf-lbl{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:var(--tx);margin:6px 0 8px;cursor:pointer;text-align:left}
+.inf-lbl input{width:17px;height:17px;margin:0;accent-color:#0284c7}
+.nav-item{width:100%;padding:14px;border-radius:12px;border:1.5px solid var(--b);background:#ffffff;color:var(--tx);font-weight:900;font-size:15px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;transition:transform .08s}
+.nav-item:active{transform:scale(.98)}
+.nav-item.act-nav{border-color:#0284c7;background:linear-gradient(180deg,#e0f2fe,#bae6fd);color:#0369a1}
 .w-full{width:100%;padding:12px;border:0;border-radius:10px;font-weight:800;font-size:13px;cursor:pointer;margin-top:10px}
 </style>
 </head>
-
-  <body>
+<body>
 <header>
   <div class="top-brand">
     <svg class="w-ico" viewBox="0 0 24 24" fill="none">
-      <rect x="2" y="5" width="20" height="15" rx="3.5" fill="#ffd700"/>
+      <rect x="2" y="5" width="20" height="15" rx="3.5" fill="#f59e0b"/>
       <path d="M2 8.5C2 6.57 3.57 5 5.5 5H17.5C18.88 5 20 6.12 20 7.5V9H2V8.5Z" fill="#d97706"/>
-      <rect x="15" y="11" width="7" height="5" rx="1.5" fill="#131824"/>
+      <rect x="15" y="11" width="7" height="5" rx="1.5" fill="#0f2342"/>
       <circle cx="17.8" cy="13.5" r="1.2" fill="#ffd700"/>
     </svg>
     <div class="logo"><span class="nul">NUL</span><span class="grd">GRAIDER</span></div>
@@ -113,136 +117,69 @@ input{width:100%;background:#0b0f18;border:1px solid var(--b);border-radius:10px
   <div class="hr">
     <div class="hl">
       <div class="bw"><span class="bal" id="b">0 ₽</span><button class="db" onclick="uiSnd(4);openDep()"><span class="plus-b">+</span>Пополнить баланс</button></div>
-      <button class="ab" onclick="uiSnd(4);openAdm()">Админ<span class="bdg" id="bg" style="display:none">0</span></button>
+      <button class="ab" id="abtn" style="display:none" onclick="uiSnd(4);openAdm()">Админ<span class="bdg" id="bg" style="display:none">0</span></button>
     </div>
-    <div id="au"></div>
+    <button type="button" class="menu-btn" onclick="uiSnd(3);oMenu()" title="Меню">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+        <path d="M4 7H20M4 12H20M4 17H20" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+    </button>
   </div>
 </header>
 <div class="box">
   <div class="card">
     <button type="button" class="sq-btn sq-l off" id="fbtn" onclick="uiSnd(3);togFast()" title="Fast-режим">
-      <svg class="sq-ico" viewBox="0 0 24 24" fill="none">
-        <path d="M13 2L4 14H11.5L10.5 22L20 10H12.5L13 2Z" fill="#ffffff"/>
-      </svg>
+      <svg class="sq-ico" viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14H11.5L10.5 22L20 10H12.5L13 2Z" fill="#ffffff"/></svg>
     </button>
     <button type="button" class="sq-btn sq-r act-w" id="sbtn" onclick="togMute()" title="Звук стрелки">
-      <svg class="sq-ico" id="sico" viewBox="0 0 24 24" fill="none">
-        <path d="M11 5L6 9H2V15H6L11 19V5Z" fill="#ffffff"/>
-        <path d="M15.5 8.5C16.8 9.8 16.8 14.2 15.5 15.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
-        <path d="M18.5 5.5C21 8 21 16 18.5 18.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
-      </svg>
+      <svg class="sq-ico" id="sico" viewBox="0 0 24 24" fill="none"><path d="M11 5L6 9H2V15H6L11 19V5Z" fill="#ffffff"/><path d="M15.5 8.5C16.8 9.8 16.8 14.2 15.5 15.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M18.5 5.5C21 8 21 16 18.5 18.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/></svg>
     </button>
     <div class="whl">
-      <div class="ext-ticks"></div>
-      <div class="ext-maj"></div>
-      <div class="rng" id="r"></div>
-      <div class="mys-arc mys-hide" id="marc"></div>
-      <div class="mys-tag mys-hide" id="mtag">?</div>
+      <div class="ext-ticks"></div><div class="ext-maj"></div><div class="rng" id="r"></div>
+      <div class="mys-arc mys-hide" id="marc"></div><div class="mys-tag mys-hide" id="mtag">?</div>
       <div class="orb" id="o"><div class="chev"></div></div>
-      <div class="inn">
-        <div class="ch" id="c">47.5%</div>
-        <div class="wp" id="w">Выигрыш: 200 ₽</div>
-      </div>
+      <div class="inn"><div class="ch" id="c">47.5%</div><div class="wp" id="w">Выигрыш: 200 ₽</div></div>
     </div>
-    <div class="st-wrap" id="sw"><div class="st" id="s">Пополни баланс, настрой ставку и жми «Апгрейд»</div></div>
+    <div class="st-wrap" id="sw"><div class="st" id="s">Войди в аккаунт через меню справа, пополни баланс и жми «Апгрейд»</div></div>
     <button class="go" id="g" onclick="spin()">АПГРЕЙД</button>
   </div>
   <div class="card">
-    <div class="grp">
-      <label><span>Сумма для апгрейда</span></label>
-      <div class="bet-join">
-        <input type="number" id="in" value="100" oninput="bet=Math.max(0,Math.floor(+this.value||0));upd()">
-        <button type="button" class="max-btn" onclick="uiSnd(1);setB(bal)">Весь баланс</button>
-      </div>
-    </div>
+    <div class="grp"><label><span>Сумма для апгрейда</span></label><div class="bet-join"><input type="number" id="in" value="100" oninput="bet=Math.max(0,Math.floor(+this.value||0));upd()"><button type="button" class="max-btn" onclick="uiSnd(1);setB(bal)">Весь баланс</button></div></div>
     <div class="grp"><label><span>Множитель</span></label><div class="row" id="rm"><button class="btn act" onclick="uiSnd(1);setM(2)">x2</button><button class="btn" onclick="uiSnd(1);setM(3)">x3</button><button class="btn" onclick="uiSnd(1);setM(10)">x10</button></div></div>
     <div class="grp" style="margin:0"><label><span>Или шанс победы</span></label><div class="row" id="rc"><button class="btn" onclick="uiSnd(2);setC(30)">30%</button><button class="btn" onclick="uiSnd(2);setC(50)">50%</button><button class="btn" onclick="uiSnd(2);setC(75)">75%</button></div></div>
   </div>
 </div>
 <div class="mod" id="md" onclick="if(event.target===this)cl()"><div class="mb" id="mc"></div></div>
 <script>
-const PASS='2255',PH='+7 (952) 102-86-95',RAW='89521028695';
-let bal=Number(localStorage.getItem('ng_b2'))||0,usr=JSON.parse(localStorage.getItem('ng_u')||'null'),reqs=JSON.parse(localStorage.getItem('ng_rq')||'[]'),wreqs=JSON.parse(localStorage.getItem('ng_wq')||'[]');
-let rawPr=JSON.parse(localStorage.getItem('ng_pr2')||'{"START":{"sum":200,"left":99},"NUL2026":{"sum":500,"left":99}}'),promos={};
-Object.keys(rawPr).forEach(k=>{promos[k]=typeof rawPr[k]==='number'?{sum:rawPr[k],left:10}:rawPr[k]});
-let usedP=JSON.parse(localStorage.getItem('ng_up')||'[]'),rig=Number(localStorage.getItem('ng_rg'))||0;
-let bet=100,md='m',val=2,ch=47.5,ml=2,sp=0,rot=0,fast=0,muted=Number(localStorage.getItem('ng_mt'))||0,mysOn=0,mysLeft=5+Math.floor(Math.random()*14),ac=null,lastTick=0;
+const SB_URL='https://supabase.co',SB_KEY='sb_publishable_aPX_E8yg0eLoAfqPRK5d1g_y9yFWee4',ADM_MAIL='d3753012@gmail.com',PASS='2255',PH='+7 (952) 102-86-95',RAW='89521028695';
+const sb=window.supabase.createClient(SB_URL,SB_KEY);
+let bal=0,usr=null,prof=null,bet=100,md='m',val=2,ch=47.5,ml=2,sp=0,rot=0,fast=0,muted=Number(localStorage.getItem('ng_mt'))||0,mysOn=0,mysLeft=5+Math.floor(Math.random()*14),rig=Number(localStorage.getItem('ng_rg'))||0,ac=null,lastTick=0;
+function isAdm(){return usr&&usr.email&&usr.email.toLowerCase()===ADM_MAIL}
 function vib(ms){try{if(navigator.vibrate)navigator.vibrate(ms)}catch(e){}}
 function tone(f,tp,d,dl,v){if(!ac)ac=new(window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();let n=ac.currentTime+dl,o=ac.createOscillator(),g=ac.createGain();o.type=tp;o.frequency.setValueAtTime(f,n);g.gain.setValueAtTime(v||.16,n);g.gain.exponentialRampToValueAtTime(.001,n+d);o.connect(g);g.connect(ac.destination);o.start(n);o.stop(n+d+.01)}
-function tsok(){
-  let nowMs=performance.now();if(nowMs-lastTick<46)return;lastTick=nowMs;
-  if(!ac)ac=new(window.AudioContext||window.webkitAudioContext)();
-  if(ac.state==='suspended')ac.resume();
-  let n=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();
-  o.type='triangle';o.frequency.setValueAtTime(620,n);o.frequency.exponentialRampToValueAtTime(190,n+.014);
-  g.gain.setValueAtTime(.11,n);g.gain.exponentialRampToValueAtTime(.001,n+.015);
-  o.connect(g);g.connect(ac.destination);o.start(n);o.stop(n+.017);
-}
-
-  function uiSnd(k){
-  try{
-    vib(14);
-    if(k===1){tone(580,'sine',.06,0,.14);tone(880,'sine',.08,.04,.12)}
-    else if(k===2){tone(420,'triangle',.07,0,.15);tone(630,'triangle',.09,.04,.13)}
-    else if(k===3){tone(740,'sine',.05,0,.13);tone(520,'sine',.06,.04,.11)}
-    else if(k===4){tone(490,'sine',.06,0,.12)}
-    else if(k===5){tone(320,'triangle',.09,0,.2);tone(640,'sine',.12,.05,.18);vib(35);setTimeout(()=>vib(22),45)}
-  }catch(e){}
-}
+function tsok(){let nowMs=performance.now();if(nowMs-lastTick<46)return;lastTick=nowMs;if(!ac)ac=new(window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();let n=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.setValueAtTime(620,n);o.frequency.exponentialRampToValueAtTime(190,n+.014);g.gain.setValueAtTime(.11,n);g.gain.exponentialRampToValueAtTime(.001,n+.015);o.connect(g);g.connect(ac.destination);o.start(n);o.stop(n+.017)}
+  function uiSnd(k){try{vib(14);if(k===1){tone(580,'sine',.06,0,.14);tone(880,'sine',.08,.04,.12)}else if(k===2){tone(420,'triangle',.07,0,.15);tone(630,'triangle',.09,.04,.13)}else if(k===3){tone(740,'sine',.05,0,.13);tone(520,'sine',.06,.04,.11)}else if(k===4){tone(490,'sine',.06,0,.12)}else if(k===5){tone(320,'triangle',.09,0,.2);tone(640,'sine',.12,.05,.18);vib(35);setTimeout(()=>vib(22),45)}}catch(e){}}
 function snd(t){if(muted)return;try{if(t===0)tsok();else if(t===1){tone(523,'sine',.25,0,.2);tone(659,'sine',.25,.08,.2);tone(784,'sine',.3,.16,.2);tone(1046,'sine',.35,.24,.22);vib(30)}else{tone(210,'sawtooth',.25,0,.15);tone(155,'sawtooth',.3,.15,.15);vib(80)}}catch(e){}}
-function fireworks(big){
-  let box=document.getElementById('sw'),cols=big?['#ffd700','#fff3a1','#f59e0b','#22c55e']:['#ffd700','#22c55e','#4ade80','#fff'],cnt=big?34:20;
-  for(let i=0;i<cnt;i++){
-    let p=document.createElement('div');p.className='spark';
-    let a=Math.random()*Math.PI*2,dist=(big?45:35)+Math.random()*(big?85:60);
-    p.style.setProperty('--tx',Math.cos(a)*dist+'px');
-    p.style.setProperty('--ty',Math.sin(a)*dist+'px');
-    p.style.background=cols[i%cols.length];
-    p.style.boxShadow='0 0 6px '+cols[i%cols.length];
-    box.appendChild(p);setTimeout(()=>p.remove(),900);
-  }
-}
-function sv(){
-  localStorage.setItem('ng_b2',bal);localStorage.setItem('ng_rq',JSON.stringify(reqs));localStorage.setItem('ng_wq',JSON.stringify(wreqs));
-  localStorage.setItem('ng_pr2',JSON.stringify(promos));localStorage.setItem('ng_up',JSON.stringify(usedP));localStorage.setItem('ng_rg',rig);
-  document.getElementById('b').textContent=Math.floor(bal)+' ₽';
-  let tot=reqs.length+wreqs.filter(w=>!w.paid).length,g=document.getElementById('bg');
-  g.style.display=tot?'inline-block':'none';g.textContent=tot;
-}
+function fireworks(big){let box=document.getElementById('sw'),cols=big?['#f59e0b','#fbbf24','#0284c7','#22c55e']:['#0284c7','#38bdf8','#22c55e','#f59e0b'],cnt=big?34:20;for(let i=0;i<cnt;i++){let p=document.createElement('div');p.className='spark';let a=Math.random()*Math.PI*2,dist=(big?45:35)+Math.random()*(big?85:60);p.style.setProperty('--tx',Math.cos(a)*dist+'px');p.style.setProperty('--ty',Math.sin(a)*dist+'px');p.style.background=cols[i%cols.length];p.style.boxShadow='0 0 6px '+cols[i%cols.length];box.appendChild(p);setTimeout(()=>p.remove(),900)}}
+async function syncBal(nb){bal=Math.max(0,Math.floor(nb));document.getElementById('b').textContent=bal+' ₽';if(usr){prof.bal=bal;await sb.from('profiles').update({bal:bal}).eq('id',usr.id)}}
+async function updAdmBdg(){let ab=document.getElementById('abtn');if(!isAdm()){ab.style.display='none';return}ab.style.display='inline-block';let{data}=await sb.from('requests').select('id').eq('status','pending');let n=data?data.length:0,g=document.getElementById('bg');g.style.display=n?'inline-block':'none';g.textContent=n}
 function togFast(){if(!sp){fast=fast?0:1;let b=document.getElementById('fbtn');b.classList.toggle('act-w',!!fast);b.classList.toggle('off',!fast)}}
-function rSnd(){
-  let b=document.getElementById('sbtn'),ic=document.getElementById('sico');
-  b.classList.toggle('act-w',!muted);b.classList.toggle('off',!!muted);
-  ic.innerHTML=muted?'<path d="M11 5L6 9H2V15H6L11 19V5Z" fill="#94a3b8"/><path d="M22 9L16 15M16 9L22 15" stroke="#ef4444" stroke-width="2.2" stroke-linecap="round"/>':'<path d="M11 5L6 9H2V15H6L11 19V5Z" fill="#ffffff"/><path d="M15.5 8.5C16.8 9.8 16.8 14.2 15.5 15.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M18.5 5.5C21 8 21 16 18.5 18.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>';
-}
+function rSnd(){let b=document.getElementById('sbtn'),ic=document.getElementById('sico');b.classList.toggle('act-w',!muted);b.classList.toggle('off',!!muted);ic.innerHTML=muted?'<path d="M11 5L6 9H2V15H6L11 19V5Z" fill="#94a3b8"/><path d="M22 9L16 15M16 9L22 15" stroke="#ef4444" stroke-width="2.2" stroke-linecap="round"/>':'<path d="M11 5L6 9H2V15H6L11 19V5Z" fill="#ffffff"/><path d="M15.5 8.5C16.8 9.8 16.8 14.2 15.5 15.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M18.5 5.5C21 8 21 16 18.5 18.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>'}
 function togMute(){muted=muted?0:1;localStorage.setItem('ng_mt',muted);rSnd();if(!muted)uiSnd(3);else vib(14)}
 function setB(v){if(!sp){bet=Math.max(1,Math.floor(v));document.getElementById('in').value=bet;upd()}}
 function setM(m){if(!sp){md='m';val=m;upd()}}
 function setC(c){if(!sp){md='c';val=c;upd()}}
-function upd(){
-  document.querySelectorAll('#rm .btn').forEach(e=>e.classList.toggle('act',md==='m'&&e.textContent==='x'+val));
-  document.querySelectorAll('#rc .btn').forEach(e=>e.classList.toggle('actg',md==='c'&&parseInt(e.textContent)===val));
-  if(md==='m'){ml=val;ch=+(95/val).toFixed(1)}else{ch=val;ml=+(95/val).toFixed(2)}
-  let half=(ch/100)*180;
-  document.getElementById('r').style.setProperty('--half',half+'deg');
-  document.getElementById('c').textContent=ch+'%';
-  document.getElementById('w').textContent='Выигрыш: '+Math.round(bet*ml)+' ₽';
-}
-function setMys(show){
-  mysOn=show?1:0;
-  document.getElementById('marc').classList.toggle('mys-hide',!show);
-  document.getElementById('mtag').classList.toggle('mys-hide',!show);
-}
+function upd(){document.querySelectorAll('#rm .btn').forEach(e=>e.classList.toggle('act',md==='m'&&e.textContent==='x'+val));document.querySelectorAll('#rc .btn').forEach(e=>e.classList.toggle('actg',md==='c'&&parseInt(e.textContent)===val));if(md==='m'){ml=val;ch=+(95/val).toFixed(1)}else{ch=val;ml=+(95/val).toFixed(2)}let half=(ch/100)*180;document.getElementById('r').style.setProperty('--half',half+'deg');document.getElementById('c').textContent=ch+'%';document.getElementById('w').textContent='Выигрыш: '+Math.round(bet*ml)+' ₽'}
+function setMys(show){mysOn=show?1:0;document.getElementById('marc').classList.toggle('mys-hide',!show);document.getElementById('mtag').classList.toggle('mys-hide',!show)}
 function easeSlow(t){return t<.5?8*t*t*t*t:1-Math.pow(-2*t+2,4)/2}
 function easeFast(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
-function spin(){
-  if(sp)return;if(bet<=0)return alert('Введи сумму!');if(bet>bal)return openDep();
-  uiSnd(5);sp=1;bal-=bet;sv();
+async function spin(){
+  if(sp)return;if(!usr)return oLg();if(bet<=0)return alert('Введи сумму!');if(bet>bal)return openDep();
+  uiSnd(5);sp=1;await syncBal(bal-bet);
   let gb=document.getElementById('g');gb.disabled=1;gb.innerHTML='<span class="dots"><i></i><i></i><i></i></span>';
   let st=document.getElementById('s');st.className='st';st.textContent='';
-  let half=(ch/100)*180,target=rig?(180+(Math.random()*2-1)*Math.max(2,half*0.72)+360)%360:Math.random()*360;
-  let diff=Math.abs(((target-180+540)%360)-180);
-  let isMys=(mysOn&&diff<=7.5),ok=(diff<=half),sr=rot,d=target-(rot%360);if(d<0)d+=360;
+  let half=(ch/100)*180,target=(isAdm()&&rig)?(180+(Math.random()*2-1)*Math.max(2,half*0.72)+360)%360:Math.random()*360;
+  let diff=Math.abs(((target-180+540)%360)-180),isMys=(mysOn&&diff<=8.5),ok=(diff<=half),sr=rot,d=target-(rot%360);if(d<0)d+=360;
   let turns=fast?720:1080,dur=fast?1650:6600,tr=rot+turns+d,t0=performance.now(),ls=Math.floor(sr/18);
   function an(now){
     let p=Math.min(1,(now-t0)/dur),cur=sr+(tr-sr)*(fast?easeFast(p):easeSlow(p));
@@ -251,67 +188,58 @@ function spin(){
     if(p<1)requestAnimationFrame(an);
     else{
       rot=tr;sp=0;gb.disabled=0;gb.textContent='АПГРЕЙД';
-      if(isMys){let rx=1+Math.floor(Math.random()*50),w=Math.round(bet*rx);bal+=w;sv();snd(1);st.className='st win';st.textContent='ТАЙНЫЙ ПРИЗ x'+rx+'! +'+w+' ₽';fireworks(1)}
-      else if(ok){let w=Math.round(bet*ml);bal+=w;sv();snd(1);st.className='st win';st.textContent='ПОБЕДА! +'+w+' ₽';fireworks(0)}
+      if(isMys){let rx=1+Math.floor(Math.random()*50),w=Math.round(bet*rx);syncBal(bal+w);snd(1);st.className='st win';st.textContent='ТАЙНЫЙ ПРИЗ x'+rx+'! +'+w+' ₽';fireworks(1)}
+      else if(ok){let w=Math.round(bet*ml);syncBal(bal+w);snd(1);st.className='st win';st.textContent='ПОБЕДА! +'+w+' ₽';fireworks(0)}
       else{snd(2);st.className='st lose';st.textContent='НЕ ПОВЕЗЛО!'}
-      if(mysOn){setMys(0);mysLeft=5+Math.floor(Math.random()*14)}
-      else{mysLeft--;if(mysLeft<=0)setMys(1)}
+      if(mysOn){setMys(0);mysLeft=5+Math.floor(Math.random()*14)}else{mysLeft--;if(mysLeft<=0)setMys(1)}
     }
   }
   requestAnimationFrame(an);
 }
-
   function cpTxt(b,txt){uiSnd(4);navigator.clipboard.writeText(txt).then(()=>{b.textContent='Скопировано!';setTimeout(()=>b.textContent='Копировать',1500)}).catch(()=>alert(txt))}
-function openDep(){
-  if(sp)return;
-  let h='<button class="x-cl" onclick="uiSnd(4);cl()">✕</button><h3>Пополнение по СБП</h3><p>Переведи нужную сумму по номеру телефона и нажми «Я перевёл»</p>';
-  h+='<div class="rb"><div><div style="font-size:11px;color:var(--m)">Номер СБП:</div><b>'+PH+'</b></div><button class="cb" onclick="cpTxt(this,RAW)">Копировать</button></div>';
-  h+='<input type="number" id="ds" value="500" placeholder="Сумма (₽)"><div class="ma"><button style="background:#283147;color:#fff" onclick="uiSnd(4);cl()">Отмена</button><button style="background:#22c55e;color:#000" onclick="uiSnd(4);sReq()">Я перевёл</button></div>';
-  document.getElementById('mc').innerHTML=h;document.getElementById('md').classList.add('show');
-}
-function sReq(){
-  let s=Math.floor(+document.getElementById('ds').value||0);if(s<10)return alert('Минимум 10 ₽');
-  let c=Math.floor(1000+Math.random()*9000);reqs.push({id:Date.now(),c:c,s:s,n:usr?usr.n:'Гость'});sv();
-  document.getElementById('mc').innerHTML='<h3 style="color:var(--g)">Заявка #'+c+' создана!</h3><p>Сумма: <b>'+s+' ₽</b>. Ожидайте подтверждения перевода администратором.</p><div class="ma"><button style="background:var(--g);color:#000" onclick="uiSnd(4);cl()">Понятно</button></div>';
-}
-function openAdm(){if(prompt('Пароль админа:')!==PASS)return alert('Неверный пароль!');rAdm();document.getElementById('md').classList.add('show')}
-function togRig(){rig=rig?0:1;sv();uiSnd(1);rAdm()}
-function rAdm(){
-  let h='<button class="rig-btn'+(rig?' on':'')+'" onclick="togRig()">'+(rig?'Подкрутка шансов: ВКЛ (100% заход)':'Активировать подкрутку шансов')+'</button>';
-  h+='<div class="p-lbl" style="text-align:left">Пополнения</div>';
-  h+=reqs.length?reqs.map(r=>'<div class="ri"><div style="display:flex;justify-content:space-between;margin-bottom:6px"><b>#'+r.c+' ('+r.n+')</b><span style="color:var(--gr);font-weight:900">+'+r.s+' ₽</span></div><div class="ma"><button style="background:var(--gr);color:#000;padding:6px" onclick="app('+r.id+')">Подтвердить</button><button style="background:var(--r);color:#fff;padding:6px" onclick="rej('+r.id+')">Отклонить</button></div></div>').join(''):'<p style="text-align:left;margin-bottom:10px">Нет заявок на пополнение.</p>';
-  let pw=wreqs.filter(w=>!w.paid);
+function openDep(){if(sp)return;if(!usr)return oLg();document.getElementById('mc').innerHTML='<button class="x-cl" onclick="uiSnd(4);cl()">✕</button><h3>Пополнение по СБП</h3><p>Переведи нужную сумму по номеру телефона и нажми «Я перевёл»</p><div class="rb"><div><div style="font-size:11px;color:var(--m)">Номер СБП:</div><b>'+PH+'</b></div><button class="cb" onclick="cpTxt(this,RAW)">Копировать</button></div><input type="number" id="ds" value="500" placeholder="Сумма (₽)"><div class="ma"><button style="background:#dbeafe;color:#1e3a8a" onclick="uiSnd(4);cl()">Отмена</button><button style="background:#22c55e;color:#fff" onclick="uiSnd(4);sReq()">Я перевёл</button></div>';document.getElementById('md').classList.add('show')}
+async function sReq(){let s=Math.floor(+document.getElementById('ds').value||0);if(s<10)return alert('Минимум 10 ₽');let c=Math.floor(1000+Math.random()*9000);await sb.from('requests').insert({type:'dep',code:c,user_id:usr.id,nick:prof.nick,gross:s,net:s});updAdmBdg();document.getElementById('mc').innerHTML='<h3 style="color:#0284c7">Заявка #'+c+' создана!</h3><p>Сумма: <b>'+s+' ₽</b>. Ожидайте подтверждения перевода администратором.</p><div class="ma"><button style="background:#0284c7;color:#fff" onclick="uiSnd(4);cl()">Понятно</button></div>'}
+function openAdm(){if(!isAdm())return;if(prompt('Пароль админа:')!==PASS)return alert('Неверный пароль!');rAdm();document.getElementById('md').classList.add('show')}
+function togRig(){rig=rig?0:1;localStorage.setItem('ng_rg',rig);uiSnd(1);rAdm()}
+function togInf(){let cb=document.getElementById('pinf'),inp=document.getElementById('npl');inp.disabled=cb.checked;if(cb.checked)inp.value='';}
+async function rAdm(){
+  let{data:rq}=await sb.from('requests').select('*').eq('status','pending').order('id',{ascending:false}),{data:pr}=await sb.from('promos').select('*');
+  let deps=(rq||[]).filter(x=>x.type==='dep'),wds=(rq||[]).filter(x=>x.type==='wd');
+  let h='<button class="rig-btn'+(rig?' on':'')+'" onclick="togRig()">'+(rig?'Подкрутка шансов: ВКЛ (100% заход)':'Активировать подкрутку шансов')+'</button><div class="p-lbl" style="text-align:left">Пополнения</div>';
+  h+=deps.length?deps.map(r=>'<div class="ri"><div style="display:flex;justify-content:space-between;margin-bottom:6px"><b>#'+r.code+' ('+r.nick+')</b><span style="color:var(--gr);font-weight:900">+'+r.gross+' ₽</span></div><div class="ma"><button style="background:#22c55e;color:#fff;padding:6px" onclick="appD('+r.id+',\''+r.user_id+'\','+r.gross+')">Подтвердить</button><button style="background:#ef4444;color:#fff;padding:6px" onclick="rejD('+r.id+')">Отклонить</button></div></div>').join(''):'<p style="text-align:left;margin-bottom:10px">Нет заявок.</p>';
   h+='<div class="p-lbl" style="text-align:left">Выводы средств</div>';
-  h+=pw.length?pw.map(w=>'<div class="ri"><div style="display:flex;justify-content:space-between;margin-bottom:4px"><b>#'+w.c+' ('+w.n+')</b><span style="color:var(--g);font-weight:900">'+w.net+' ₽</span></div><div style="font-size:12px;color:var(--m);margin-bottom:6px">Списано: '+w.gross+' ₽ (-5%) • Тел: <b style="color:#fff">'+w.ph+'</b></div><div class="ma"><button style="background:#283147;color:#fff;padding:6px" onclick="cpTxt(this,\''+w.ph+'\')">Копировать тел</button><button style="background:var(--gr);color:#000;padding:6px" onclick="payW('+w.id+')">Выплачено</button><button style="background:var(--r);color:#fff;padding:6px" onclick="rejW('+w.id+')">Отмена</button></div></div>').join(''):'<p style="text-align:left;margin-bottom:10px">Нет заявок на вывод.</p>';
-  let pk=Object.keys(promos);
-  h+='<div class="p-lbl" style="text-align:left">Создать промокод</div>';
-  h+='<div class="adm-pgrid"><input id="npc" placeholder="Название" style="text-transform:uppercase"><input type="number" id="nps" placeholder="Сумма ₽"></div>';
-  h+='<div class="promo-row" style="margin-bottom:8px"><input type="number" id="npl" placeholder="Кол-во активаций"><button style="border-color:var(--g);color:var(--g)" onclick="addP()">Создать промокод</button></div>';
-  h+=pk.length?pk.map(k=>'<div class="ri" style="display:flex;justify-content:space-between;align-items:center;padding:8px 10px"><div><b>'+k+'</b> • <span style="color:var(--gr);font-weight:800">+'+promos[k].sum+' ₽</span><div style="font-size:11px;color:var(--m)">Осталось активаций: '+promos[k].left+'</div></div><button style="background:var(--r);color:#fff;border:0;border-radius:6px;padding:5px 8px;font-size:11px;font-weight:800;cursor:pointer" onclick="delP(\''+k+'\')">Удалить</button></div>').join(''):'';
-  document.getElementById('mc').innerHTML='<button class="x-cl" onclick="uiSnd(4);cl()">✕</button><h3>Админ-панель</h3>'+h+'<div class="ma"><button style="background:#283147;color:#fff" onclick="uiSnd(4);cl()">Закрыть</button></div>';
+  h+=wds.length?wds.map(w=>'<div class="ri"><div style="display:flex;justify-content:space-between;margin-bottom:4px"><b>#'+w.code+' ('+w.nick+')</b><span style="color:#d97706;font-weight:900">'+w.net+' ₽</span></div><div style="font-size:12px;color:var(--m);margin-bottom:6px">Списано: '+w.gross+' ₽ (-5%) • Тел: <b style="color:var(--tx)">'+w.phone+'</b></div><div class="ma"><button style="background:#dbeafe;color:#1e3a8a;padding:6px" onclick="cpTxt(this,\''+w.phone+'\')">Тел</button><button style="background:#22c55e;color:#fff;padding:6px" onclick="payW('+w.id+')">Выплачено</button><button style="background:#ef4444;color:#fff;padding:6px" onclick="rejW('+w.id+',\''+w.user_id+'\','+w.gross+')">Отмена</button></div></div>').join(''):'<p style="text-align:left;margin-bottom:10px">Нет заявок.</p>';
+  h+='<div class="p-lbl" style="text-align:left">Создать промокод</div><div class="adm-pgrid"><input id="npc" placeholder="Название" style="text-transform:uppercase"><input type="number" id="nps" placeholder="Сумма ₽"></div><label class="inf-lbl"><input type="checkbox" id="pinf" onchange="togInf()">Бесконечные активации (по 1 на игрока)</label><div class="promo-row" style="margin-bottom:8px"><input type="number" id="npl" placeholder="Активаций"><button onclick="addP()">Создать промокод</button></div>';
+  h+=(pr||[]).map(p=>'<div class="ri" style="display:flex;justify-content:space-between;align-items:center;padding:8px 10px"><div><b>'+p.code+'</b> • <span style="color:var(--gr);font-weight:800">+'+p.sum+' ₽</span><div style="font-size:11px;color:var(--m)">Активаций: '+(p.left_cnt>=999999?'∞ (бесконечно)':p.left_cnt)+'</div></div><button style="background:#ef4444;color:#fff;border:0;border-radius:6px;padding:5px 8px;font-size:11px;font-weight:800;cursor:pointer" onclick="delP(\''+p.code+'\')">Удалить</button></div>').join('');
+  document.getElementById('mc').innerHTML='<button class="x-cl" onclick="uiSnd(4);cl()">✕</button><h3>Админ-панель</h3>'+h+'<div class="ma"><button style="background:#dbeafe;color:#1e3a8a" onclick="uiSnd(4);cl()">Закрыть</button></div>';
 }
-  function addP(){let c=document.getElementById('npc').value.trim().toUpperCase(),s=Math.floor(+document.getElementById('nps').value||0),l=Math.floor(+document.getElementById('npl').value||0);if(!c||s<1||l<1)return alert('Заполни название, сумму и количество активаций!');promos[c]={sum:s,left:l};usedP=usedP.filter(x=>x!==c);sv();snd(1);rAdm()}
-function delP(k){delete promos[k];sv();uiSnd(4);rAdm()}
-function app(id){let i=reqs.findIndex(r=>r.id===id);if(i>-1){let s=reqs[i].s;bal+=s;reqs.splice(i,1);sv();snd(1);rAdm();let st=document.getElementById('s');st.className='st win';st.textContent='Депозит +'+s+' ₽ подтверждён!'}}
-function rej(id){uiSnd(4);reqs=reqs.filter(r=>r.id!==id);sv();rAdm()}
-function payW(id){let w=wreqs.find(x=>x.id===id);if(w){w.paid=1;sv();snd(1);rAdm()}}
-function rejW(id){let i=wreqs.findIndex(x=>x.id===id);if(i>-1){bal+=wreqs[i].gross;wreqs.splice(i,1);sv();uiSnd(4);rAdm()}}
-function rAu(){document.getElementById('au').innerHTML=usr?'<button class="pp" onclick="uiSnd(4);oPr()"><span class="ava">'+usr.n.charAt(0).toUpperCase()+'</span></button>':'<button class="gb" onclick="uiSnd(4);oLg()"><b style="color:#4285F4">G</b> Войти</button>'}
-function oLg(){document.getElementById('mc').innerHTML='<button class="x-cl" onclick="uiSnd(4);cl()">✕</button><h3>Вход через Google</h3><p>Укажи имя для профиля</p><input id="gn" placeholder="Никнейм"><input id="gm" placeholder="Почта Google"><div class="ma"><button style="background:#283147;color:#fff" onclick="uiSnd(4);cl()">Отмена</button><button style="background:#ffd700;color:#000" onclick="uiSnd(4);dLg()">Войти</button></div>';document.getElementById('md').classList.add('show')}
-function dLg(){usr={n:document.getElementById('gn').value.trim()||'Player',m:document.getElementById('gm').value.trim()||'user@gmail.com'};localStorage.setItem('ng_u',JSON.stringify(usr));rAu();cl()}
-function usePromo(){let c=document.getElementById('pinp').value.trim().toUpperCase();if(!c)return;let p=promos[c];if(!p||p.left<1)return alert('Промокод не найден или закончились активации!');if(usedP.includes(c))return alert('Вы уже активировали этот промокод!');let add=p.sum;p.left--;if(p.left<=0)delete promos[c];bal+=add;usedP.push(c);sv();snd(1);oPr('Промокод успешно активирован! Вы получили +'+add+' ₽');let st=document.getElementById('s');st.className='st win';st.textContent='Промокод успешно активирован! Вы получили +'+add+' ₽'}
-function oPr(msg){
-  let wh=wreqs.length?'<div class="p-sec"><div class="p-lbl">Заявки на вывод</div>'+wreqs.map(w=>'<div class="ri"><div style="display:flex;justify-content:space-between"><b>#'+w.c+' • '+w.net+' ₽</b><span style="color:'+(w.paid?'var(--gr)':'var(--g)')+'">'+(w.paid?'Переведено админом':'В обработке')+'</span></div>'+(w.paid?'<button class="w-full" style="background:var(--gr);color:#000;padding:8px" onclick="confW('+w.id+')">Подтвердить получение</button>':'')+'</div>').join('')+'</div>':'';
-  let h='<button class="x-cl" onclick="uiSnd(4);cl()">✕</button><div class="ava" style="width:56px;height:56px;font-size:24px;margin:2px auto 12px">'+usr.n.charAt(0).toUpperCase()+'</div><h3 style="margin-bottom:4px">'+usr.n+'</h3><p style="margin-bottom:0">'+usr.m+'</p><div class="p-sec"><div class="p-bal"><div style="font-size:11px;color:var(--m);margin-bottom:4px">Ваш игровой баланс</div><div style="font-size:26px;font-weight:900;color:var(--gr)">'+Math.floor(bal)+' ₽</div></div></div><div class="p-sec"><div class="p-lbl">Промокод</div><div class="promo-row"><input id="pinp" placeholder="Введите промокод"><button onclick="usePromo()">ОК</button></div>'+(msg?'<div class="p-msg">'+msg+'</div>':'')+'</div>'+wh+'<div class="p-sec" style="margin-top:18px"><button class="w-full" style="margin-top:0;background:linear-gradient(180deg,#ffd700,#f59e0b);color:#1a1100" onclick="uiSnd(4);openW()">Вывести деньги с баланса</button><button class="w-full" style="background:#1c2333;border:1px solid var(--b);color:var(--r)" onclick="uiSnd(4);out()">Выйти из аккаунта</button></div>';
-  document.getElementById('mc').innerHTML=h;document.getElementById('md').classList.add('show');
+async function addP(){let c=document.getElementById('npc').value.trim().toUpperCase(),s=Math.floor(+document.getElementById('nps').value||0),inf=document.getElementById('pinf').checked,l=inf?999999:Math.floor(+document.getElementById('npl').value||0);if(!c||s<1||(!inf&&l<1))return alert('Заполни все поля!');await sb.from('promos').upsert({code:c,sum:s,left_cnt:l});snd(1);rAdm()}
+async function delP(k){await sb.from('promos').delete().eq('code',k);uiSnd(4);rAdm()}
+async function appD(id,uid,s){await sb.from('requests').update({status:'done'}).eq('id',id);let{data}=await sb.from('profiles').select('bal').eq('id',uid).single();let nb=(data?Number(data.bal):0)+s;await sb.from('profiles').update({bal:nb}).eq('id',uid);if(uid===usr.id)syncBal(nb);updAdmBdg();snd(1);rAdm()}
+async function rejD(id){await sb.from('requests').update({status:'rej'}).eq('id',id);updAdmBdg();uiSnd(4);rAdm()}
+async function payW(id){await sb.from('requests').update({status:'paid'}).eq('id',id);updAdmBdg();snd(1);rAdm()}
+async function rejW(id,uid,g){await sb.from('requests').update({status:'rej'}).eq('id',id);let{data}=await sb.from('profiles').select('bal').eq('id',uid).single();let nb=(data?Number(data.bal):0)+g;await sb.from('profiles').update({bal:nb}).eq('id',uid);if(uid===usr.id)syncBal(nb);updAdmBdg();uiSnd(4);rAdm()}
+  function oMenu(){let sub=usr?(prof?prof.nick:usr.email):'Войти или регистрация';document.getElementById('mc').innerHTML='<button class="x-cl" onclick="uiSnd(4);cl()">✕</button><h3 style="margin-bottom:14px">Навигация</h3><button class="nav-item act-nav" onclick="uiSnd(3);cl()"><span>⚡ Апгрейды</span><span>→</span></button><button class="nav-item" onclick="uiSnd(3);usr?oPr():oLg()"><span>👤 Профиль</span><span style="font-size:12px;color:var(--m);font-weight:700">'+sub+'</span></button>';document.getElementById('md').classList.add('show')}
+function oLg(isReg){document.getElementById('mc').innerHTML='<button class="x-cl" onclick="uiSnd(4);cl()">✕</button><h3>'+(isReg?'Регистрация':'Вход в аккаунт')+'</h3><p>'+(isReg?'Создай аккаунт по почте и паролю':'Войди по почте или через Google')+'</p>'+(isReg?'<input id="gn" placeholder="Ваш никнейм">':'')+'<input id="gm" type="email" placeholder="Почта (Email)"><input id="gp" type="password" placeholder="Пароль (минимум 6 символов)"><div class="ma"><button style="background:#22c55e;color:#fff" onclick="uiSnd(4);'+(isReg?'doReg()':'doLog()')+'">'+(isReg?'Создать аккаунт':'Войти')+'</button></div><button class="w-full" style="background:#0f2342;color:#fff" onclick="uiSnd(4);doGgl()"><b style="color:#60a5fa">G</b> Войти через Google</button><div style="margin-top:12px;font-size:12px;color:var(--m);cursor:pointer" onclick="oLg('+(!isReg)+')">'+(isReg?'Уже есть аккаунт? <b>Войти</b>':'Нет аккаунта? <b>Зарегистрироваться</b>')+'</div>';document.getElementById('md').classList.add('show')}
+async function doLog(){let m=document.getElementById('gm').value.trim(),p=document.getElementById('gp').value;let{error}=await sb.auth.signInWithPassword({email:m,password:p});if(error)return alert(error.message);cl()}
+async function doReg(){let n=document.getElementById('gn').value.trim()||'Player',m=document.getElementById('gm').value.trim(),p=document.getElementById('gp').value;if(p.length<6)return alert('Пароль минимум 6 символов!');let{data,error}=await sb.auth.signUp({email:m,password:p,options:{data:{nick:n}}});if(error)return alert(error.message);if(data.user)await sb.from('profiles').upsert({id:data.user.id,email:m,nick:n,bal:0,used_promos:[]});cl()}
+async function doGgl(){await sb.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.href.split('#')[0]}})}
+async function usePromo(){let c=document.getElementById('pinp').value.trim().toUpperCase();if(!c)return;let{data:p}=await sb.from('promos').select('*').eq('code',c).single();if(!p||p.left_cnt<1)return alert('Промокод не найден или закончились активации!');let up=prof.used_promos||[];if(up.includes(c))return alert('Вы уже активировали этот промокод!');let add=Number(p.sum);if(p.left_cnt<999999){if(p.left_cnt-1<=0)await sb.from('promos').delete().eq('code',c);else await sb.from('promos').update({left_cnt:p.left_cnt-1}).eq('code',c)}up.push(c);prof.used_promos=up;await sb.from('profiles').update({used_promos:up}).eq('id',usr.id);await syncBal(bal+add);snd(1);oPr('Промокод успешно активирован! Вы получили +'+add+' ₽')}
+async function oPr(msg){
+  let{data:wds}=await sb.from('requests').select('*').eq('user_id',usr.id).eq('type','wd').in('status',['pending','paid']);
+  let wh=(wds&&wds.length)?'<div class="p-sec"><div class="p-lbl">Заявки на вывод</div>'+wds.map(w=>'<div class="ri"><div style="display:flex;justify-content:space-between"><b>#'+w.code+' • '+w.net+' ₽</b><span style="color:'+(w.status==='paid'?'var(--gr)':'#d97706')+'">'+(w.status==='paid'?'Переведено админом':'В обработке')+'</span></div>'+(w.status==='paid'?'<button class="w-full" style="background:#22c55e;color:#fff;padding:8px" onclick="confW('+w.id+')">Подтвердить получение</button>':'')+'</div>').join('')+'</div>':'';
+  let nk=prof?prof.nick:'Player',lt=nk.charAt(0).toUpperCase();
+  document.getElementById('mc').innerHTML='<button class="x-cl" onclick="uiSnd(4);cl()">✕</button><div class="ava" style="width:56px;height:56px;font-size:24px;margin:2px auto 12px">'+lt+'</div><h3 style="margin-bottom:4px">'+nk+'</h3><p style="margin-bottom:0">'+usr.email+'</p><div class="p-sec"><div class="p-bal"><div style="font-size:11px;color:var(--m);margin-bottom:4px">Ваш игровой баланс</div><div style="font-size:26px;font-weight:900;color:#0284c7">'+bal+' ₽</div></div></div><div class="p-sec"><div class="p-lbl">Промокод</div><div class="promo-row"><input id="pinp" placeholder="Введите промокод"><button onclick="usePromo()">ОК</button></div>'+(msg?'<div class="p-msg">'+msg+'</div>':'')+'</div>'+wh+'<div class="p-sec" style="margin-top:18px"><button class="w-full" style="margin-top:0;background:linear-gradient(180deg,#38bdf8,#0284c7);color:#fff" onclick="uiSnd(4);openW()">Вывести деньги с баланса</button><button class="w-full" style="background:#fee2e2;border:1px solid #fca5a5;color:#dc2626" onclick="uiSnd(4);out()">Выйти из аккаунта</button></div>';
+  document.getElementById('md').classList.add('show');
 }
-function openW(){if(sp)return;if(bal<100)return alert('Минимальная сумма для вывода — 100 ₽');document.getElementById('mc').innerHTML='<button class="x-cl" onclick="uiSnd(4);cl()">✕</button><h3>Вывод средств</h3><p>Комиссия сервиса составляет <b>5%</b>. Введите сумму и номер телефона для перевода по СБП.</p><input type="number" id="ws" value="'+Math.floor(bal)+'" min="100" oninput="calcW()" placeholder="Сумма вывода (₽)"><div id="wcalc" style="font-size:12px;color:var(--g);font-weight:800;margin-bottom:10px">К зачислению: '+Math.floor(bal*0.95)+' ₽</div><input type="tel" id="wph" placeholder="Ваш номер телефона (СБП)"><div class="ma"><button style="background:#283147;color:#fff" onclick="uiSnd(4);oPr()">Назад</button><button style="background:var(--gr);color:#000" onclick="subW()">Вывести</button></div>'}
+function openW(){if(sp)return;if(bal<100)return alert('Минимальная сумма для вывода — 100 ₽');document.getElementById('mc').innerHTML='<button class="x-cl" onclick="uiSnd(4);cl()">✕</button><h3>Вывод средств</h3><p>Комиссия сервиса составляет <b>5%</b>. Введите сумму и номер телефона для перевода по СБП.</p><input type="number" id="ws" value="'+bal+'" min="100" oninput="calcW()" placeholder="Сумма вывода (₽)"><div id="wcalc" style="font-size:12px;color:#0284c7;font-weight:800;margin-bottom:10px">К зачислению: '+Math.floor(bal*0.95)+' ₽</div><input type="tel" id="wph" placeholder="Ваш номер телефона (СБП)"><div class="ma"><button style="background:#dbeafe;color:#1e3a8a" onclick="uiSnd(4);oPr()">Назад</button><button style="background:#22c55e;color:#fff" onclick="subW()">Вывести</button></div>'}
 function calcW(){let s=Math.floor(+document.getElementById('ws').value||0);document.getElementById('wcalc').textContent='К зачислению: '+Math.floor(s*0.95)+' ₽ (комиссия 5%)'}
-function subW(){let s=Math.floor(+document.getElementById('ws').value||0),ph=document.getElementById('wph').value.trim();if(s<100)return alert('Минимальная сумма вывода — 100 ₽');if(s>bal)return alert('Недостаточно средств на балансе!');if(ph.length<6)return alert('Укажите номер телефона!');bal-=s;let c=Math.floor(1000+Math.random()*9000),net=Math.floor(s*0.95);wreqs.push({id:Date.now(),c:c,gross:s,net:net,ph:ph,n:usr?usr.n:'Гость',paid:0});sv();uiSnd(5);oPr()}
-function confW(id){wreqs=wreqs.filter(w=>w.id!==id);sv();snd(1);oPr();let st=document.getElementById('s');st.className='st win';st.textContent='Перевод получен и подтверждён!'}
-function out(){usr=null;localStorage.setItem('ng_u','null');rAu();cl()}
+async function subW(){let s=Math.floor(+document.getElementById('ws').value||0),ph=document.getElementById('wph').value.trim();if(s<100)return alert('Минимальная сумма вывода — 100 ₽');if(s>bal)return alert('Недостаточно средств на балансе!');if(ph.length<6)return alert('Укажите номер телефона!');await syncBal(bal-s);let c=Math.floor(1000+Math.random()*9000),net=Math.floor(s*0.95);await sb.from('requests').insert({type:'wd',code:c,user_id:usr.id,nick:prof.nick,gross:s,net:net,phone:ph});updAdmBdg();uiSnd(5);oPr()}
+async function confW(id){await sb.from('requests').update({status:'done'}).eq('id',id);snd(1);oPr()}
+async function out(){await sb.auth.signOut();cl()}
 function cl(){document.getElementById('md').classList.remove('show')}
-sv();upd();rAu();rSnd();
+sb.auth.onAuthStateChange(async(_,ses)=>{usr=ses?ses.user:null;if(usr){let{data}=await sb.from('profiles').select('*').eq('id',usr.id).single();if(!data){let nk=(usr.user_metadata&&(usr.user_metadata.nick||usr.user_metadata.full_name))||usr.email.split('@')[0];await sb.from('profiles').insert({id:usr.id,email:usr.email,nick:nk,bal:0,used_promos:[]});data={id:usr.id,email:usr.email,nick:nk,bal:0,used_promos:[]}}prof=data;bal=Math.floor(Number(data.bal)||0);document.getElementById('b').textContent=bal+' ₽'}else{prof=null;bal=0;document.getElementById('b').textContent='0 ₽'}updAdmBdg()});
+upd();rSnd();
 </script>
 </body>
 </html>
