@@ -16,7 +16,7 @@
 body{background:#0d0818;color:#f8fafc;min-height:100vh;padding-bottom:24px;overflow-x:hidden;touch-action:pan-x pan-y;}
 header{background:#0d0818;border-bottom:1px solid rgba(255,255,255,0.05);padding:20px 12px 15px;display:flex;justify-content:center}
 
-/* --- ШАПКА С ОГРОМНЫМ ЛОГОТИПОМ БЕЗ ОБВОДКИ --- */
+/* --- ШАПКА С ОГРОМНЫМ ЛОГОТИПОМ --- */
 .top-brand{display:flex;align-items:center;justify-content:center;width:100%}
 .logo-wrapper { position: relative; display: flex; justify-content: center; width: 100%; margin-top: 10px; margin-bottom: 10px; }
 .logo-img { display: block; max-width: 380px; width: 100%; height: auto; mix-blend-mode: screen; filter: drop-shadow(0 0 20px rgba(168, 85, 247, 0.4)); }
@@ -57,13 +57,13 @@ header{background:#0d0818;border-bottom:1px solid rgba(255,255,255,0.05);padding
 .ch{font-size:32px;font-weight:900;color:#fff; line-height:1.1;}
 .wp{font-size:12px;color:#ffffff;font-weight:700;margin-top:3px;text-shadow:0 0 6px rgba(255,255,255,.4); position:relative; z-index:10;}
 
-/* --- МЕЧ ВМЕСТО СТРЕЛКИ (В 2.5 РАЗА БОЛЬШЕ) --- */
+/* --- МЕЧ ВМЕСТО СТРЕЛКИ (РАЗМЕР 1.7) --- */
 .orb{position:absolute;inset:24px;border-radius:50%;z-index:6;pointer-events:none}
 .chev{
     position: absolute;
-    top: -45px; /* Подняли чуть выше из-за увеличения */
+    top: -30px; 
     left: 50%;
-    transform: translateX(-50%) rotate(180deg) scale(2.5); /* Увеличили в 2.5 раза */
+    transform: translateX(-50%) rotate(180deg) scale(1.7); /* Размер 1.7 */
     width: 32px; 
     height: 70px; 
     background-image: url('22fae594a3f5b7ba72fa6887381ca7d1a60824d22212c6d384916552df9cda12.png');
