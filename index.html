@@ -12,11 +12,11 @@
 :root{--bg:#0a100a;--c:#141d14;--l:#1e2a1e;--b:#2f4030;--g:#a3e635;--gr:#22c55e;--r:#ef4444;--m:#9fb88a}
 *{box-sizing:border-box;margin:0;padding:0;font-family:sans-serif;-webkit-tap-highlight-color:transparent}
 body{background:#0a100a;color:#f8fafc;min-height:100vh;padding-bottom:24px;overflow-x:hidden;touch-action:pan-x pan-y;}
-header{background:#0a100a;border-bottom:none;padding:10px 8px 0;display:flex;justify-content:center;line-height:0}
+header{background:#0a100a;border-bottom:none;padding:4px 0 0;display:flex;justify-content:center;line-height:0}
 
 .top-brand{display:flex;align-items:center;justify-content:center;width:100%}
-.logo-wrapper { position: relative; display: flex; justify-content: center; width: 100%; margin: 0; padding: 0 8px; }
-.logo-img { display: block; max-width: min(440px, 98vw); width: 100%; height: auto; mix-blend-mode: screen; filter: drop-shadow(0 0 20px rgba(163, 230, 53, 0.5)); }
+.logo-wrapper { position: relative; display: flex; justify-content: center; width: 100%; margin: 0 0 -20px 0; padding: 0 12px; }
+.logo-img { display: block; max-width: min(470px, 94vw); width: 100%; height: auto; mix-blend-mode: screen; filter: drop-shadow(0 0 20px rgba(163, 230, 53, 0.5)); transform: translateY(8px); }
 
 .ava{width:24px;height:24px;border-radius:50%;background:var(--g);color:#000;font-weight:900;font-size:13px;display:flex;align-items:center;justify-content:center}
 .box{max-width:480px;margin:0 auto;padding:0 14px 12px}
@@ -45,7 +45,6 @@ header{background:#0a100a;border-bottom:none;padding:10px 8px 0;display:flex;jus
 .ext-maj{position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(from -0.8deg,rgba(255,255,255,.45) 0deg 1.6deg,transparent 1.6deg 30deg);-webkit-mask-image:radial-gradient(circle,transparent 117px,#000 118px,#000 132px,transparent 133px);mask-image:radial-gradient(circle,transparent 117px,#000 118px,#000 132px,transparent 133px);pointer-events:none}
 .rng{position:absolute;inset:24px;border-radius:50%;--half:85.5deg;--arc-color:#ffffff;background:conic-gradient(from 0deg,#1c2436 0deg calc(180deg - var(--half)),var(--arc-color) calc(180deg - var(--half)) calc(180deg + var(--half)),#1c2436 calc(180deg + var(--half)) 360deg);transition:--half .45s cubic-bezier(.22,1,.36,1);box-shadow:inset 0 0 14px rgba(0,0,0,.7)}
 
-/* ДЖЕКПОТ-СЕКТОР СТРОГО ВНИЗУ */
 .jps{position:absolute;inset:24px;border-radius:50%;z-index:3;pointer-events:none;display:none;filter:drop-shadow(0 0 10px #ffd700);animation:jpglow 1.2s infinite ease-in-out}
 @keyframes jpglow{0%,100%{filter:drop-shadow(0 0 8px #ffd700) drop-shadow(0 0 18px #ffb700)}50%{filter:drop-shadow(0 0 14px #fff3a1) drop-shadow(0 0 28px #ffd700)}}
 .jp-q{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);width:34px;height:34px;display:none;align-items:center;justify-content:center;z-index:5;pointer-events:none;color:#000;font-size:26px;font-weight:900;text-shadow:0 0 10px #ffd700,0 0 20px #ffb700;animation:jpq 1.5s infinite ease-in-out}
@@ -221,7 +220,7 @@ function snd(t){if(muted)return;try{if(t===0)tsok();else if(t===1){tone(523,'sin
 
 function fireworks(big){
   let box=document.getElementById('burst');
-  let cols=big?['#ffd700','#fff7cc','#a3e635','#bef264','#22c55e','#ffffff']:['#ffd700','#22c55e','#4ade80','#a3e635','#bef264'];
+  let cols=['#ff8c00','#ffa500','#ffb700','#ffd700','#a3e635','#84cc16','#22c55e','#bef264'];
   let cnt=big?110:70;
   for(let i=0;i<cnt;i++){
     let p=document.createElement('div'); p.className='spark';
@@ -232,8 +231,9 @@ function fireworks(big){
     p.style.left=(-size/2)+'px'; p.style.top=(-size/2)+'px';
     p.style.setProperty('--tx',Math.cos(a)*dist+'px');
     p.style.setProperty('--ty',Math.sin(a)*dist+'px');
-    p.style.background=cols[i%cols.length];
-    p.style.boxShadow='0 0 10px '+cols[i%cols.length];
+    let col=cols[Math.floor(Math.random()*cols.length)];
+    p.style.background=col;
+    p.style.boxShadow='0 0 10px '+col;
     p.style.animationDuration=(0.9+Math.random()*0.5)+'s';
     box.appendChild(p);
     setTimeout(()=>p.remove(),1600);
@@ -241,6 +241,14 @@ function fireworks(big){
 }
 
 function setArcColor(c){ const r=document.getElementById('r'); if(r) r.style.setProperty('--arc-color', c); }
+
+function hideJackpot(){
+  jpActive=false;
+  let el=document.getElementById('jps');
+  let q=document.getElementById('jpQ');
+  if(el) el.style.display='none';
+  if(q) q.style.display='none';
+}
 
 function rollJackpot(){
   jpActive = Math.random() < 0.08;
@@ -303,6 +311,8 @@ function spin(){
   bal-=bet; saveBal(bal);
   setArcColor('#ffffff');
   uiSnd(5); sp=1; sv();
+  hideJackpot();
+  setTimeout(()=>{ if(sp) rollJackpot(); }, 1000);
   
   let gb=document.getElementById('g'); gb.disabled=1; gb.innerHTML='<span class="dots"><i></i><i></i><i></i></span>';
   let st=document.getElementById('s'); st.className='st'; st.textContent='';
@@ -312,9 +322,6 @@ function spin(){
   else { target=Math.random()*360; }
 
   let diff=Math.abs(((target-180+540)%360)-180); let ok = diff<=half;
-  let jpDiff=999;
-  if(jpActive){ jpDiff=Math.abs(target-180); if(jpDiff>180)jpDiff=360-jpDiff; }
-  let jpHit = jpActive && jpDiff<=9;
 
   let sr=rot, d=target-(rot%360); if(d<0)d+=360; let turns=fast?720:1080, dur=fast?1650:8500, tr=rot+turns+d, t0=performance.now(), ls=Math.floor(sr/18);
   
@@ -325,6 +332,9 @@ function spin(){
     if(p<1)requestAnimationFrame(an);
     else{
       rot=tr; sp=0; gb.disabled=0; gb.textContent='АПГРЕЙД';
+      let jpDiff=999;
+      if(jpActive){ jpDiff=Math.abs(target-180); if(jpDiff>180)jpDiff=360-jpDiff; }
+      let jpHit = jpActive && jpDiff<=9;
       if(jpHit){
         let w=Math.round(bet*jpMult); bal+=w; saveBal(bal); snd(1); setArcColor('#ffd700');
         st.className='st win'; st.textContent='💎 ДЖЕКПОТ x'+jpMult+'! +'+w+' ₽'; fireworks(1);
@@ -335,7 +345,6 @@ function spin(){
         snd(2); setArcColor('#ef4444');
         st.className='st lose'; st.textContent='НЕ ПОВЕЗЛО!';
       }
-      rollJackpot();
     }
   }
   requestAnimationFrame(an);
@@ -378,7 +387,7 @@ function subW(){let s=Math.floor(+document.getElementById('ws').value||0),ph=doc
 function confW(id){db.ref('wreqs/'+id).remove();snd(1);oPr();let st=document.getElementById('s');st.className='st win';st.textContent='Перевод получен!';}
 function out(){usr=null;bal=0;sessionStorage.removeItem('ng_as');sv();cl();}
 function cl(){document.getElementById('md').classList.remove('show')}
-sv();upd();rSnd();applySnow();rollJackpot();
+sv();upd();rSnd();applySnow();hideJackpot();
 </script>
 </body>
 </html>
