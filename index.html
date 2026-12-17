@@ -12,14 +12,14 @@
 :root{--bg:#0a100a;--c:#141d14;--l:#1e2a1e;--b:#2f4030;--g:#a3e635;--gr:#22c55e;--r:#ef4444;--m:#9fb88a}
 *{box-sizing:border-box;margin:0;padding:0;font-family:sans-serif;-webkit-tap-highlight-color:transparent}
 body{background:#0a100a;color:#f8fafc;min-height:100vh;padding-bottom:24px;overflow-x:hidden;touch-action:pan-x pan-y;}
-header{background:#0a100a;border-bottom:1px solid rgba(255,255,255,0.05);padding:20px 12px 15px;display:flex;justify-content:center}
+header{background:#0a100a;border-bottom:1px solid rgba(255,255,255,0.05);padding:14px 8px 3px;display:flex;justify-content:center}
 
 .top-brand{display:flex;align-items:center;justify-content:center;width:100%}
-.logo-wrapper { position: relative; display: flex; justify-content: center; width: 100%; margin-top: 10px; margin-bottom: 10px; padding: 0 10px; }
-.logo-img { display: block; max-width: min(380px, 94vw); width: 100%; height: auto; mix-blend-mode: screen; filter: drop-shadow(0 0 20px rgba(163, 230, 53, 0.5)); }
+.logo-wrapper { position: relative; display: flex; justify-content: center; width: 100%; margin: 0; padding: 0 8px; }
+.logo-img { display: block; max-width: min(440px, 98vw); width: 100%; height: auto; mix-blend-mode: screen; filter: drop-shadow(0 0 20px rgba(163, 230, 53, 0.5)); }
 
 .ava{width:24px;height:24px;border-radius:50%;background:var(--g);color:#000;font-weight:900;font-size:13px;display:flex;align-items:center;justify-content:center}
-.box{max-width:480px;margin:0 auto;padding:10px 14px 12px}
+.box{max-width:480px;margin:0 auto;padding:2px 14px 12px}
 .card{position:relative;background:var(--c);border:1px solid var(--b);border-radius:18px;padding:16px 14px;margin-bottom:12px;text-align:center}
 .balance-container{display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:30px;}
 .bw{display:flex;align-items:center;gap:6px;background:var(--l);padding:6px 8px 6px 14px;border-radius:12px;border:1px solid var(--b);min-width:0;box-shadow:inset 0 2px 5px rgba(0,0,0,0.3)}
@@ -30,20 +30,23 @@ header{background:#0a100a;border-bottom:1px solid rgba(255,255,255,0.05);padding
 .ab:active{transform:translateY(2px);box-shadow:none}
 .bdg{position:absolute;top:-5px;right:-5px;background:var(--r);color:#fff;font-size:10px;padding:1px 5px;border-radius:9px}
 
-.sq-btn{position:absolute;top:80px;width:36px;height:36px;border-radius:10px;background:var(--l);border:1.5px solid rgba(255,255,255,.88);display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:10;box-shadow:0 3px 0 #0a100a;transition:transform .08s,box-shadow .08s,background .2s,opacity .2s}
-.sq-btn:active{transform:translateY(2px);box-shadow:0 1px 0 #0a100a}
+.sq-btn{position:absolute;top:80px;width:36px;height:36px;border-radius:10px;background:linear-gradient(180deg,rgba(163,230,53,.22),rgba(132,204,22,.08));border:1.5px solid var(--g);display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:10;box-shadow:0 0 12px rgba(163,230,53,.35),0 3px 0 #0a100a;transition:transform .08s,box-shadow .08s,background .2s,opacity .2s}
+.sq-btn:active{transform:translateY(2px);box-shadow:0 0 8px rgba(163,230,53,.3),0 1px 0 #0a100a}
 .sq-l{left:12px}
 .sq-l2{left:56px}
-.sq-btn.act-w{background:rgba(255,255,255,.16);border-color:#ffffff}
-.sq-btn.off{border-color:rgba(255,255,255,.28);opacity:.55}
+.sq-btn.act-w{background:rgba(163,230,53,.32);border-color:#d9f99d}
+.sq-btn.off{border-color:rgba(163,230,53,.35);opacity:.6}
 .sq-ico{width:19px;height:19px}
-.menu-btn{position:absolute;top:80px;right:12px;width:36px;height:36px;border-radius:10px;background:#1e2a1e;border:1.5px solid rgba(255,255,255,.88);display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;box-shadow:0 3px 0 #0a100a,inset 0 1px 1px rgba(255,255,255,.22);transition:transform .08s,box-shadow .08s;z-index:10}
-.menu-btn:active{transform:translateY(2px);box-shadow:0 1px 0 #0a100a}
+.menu-btn{position:absolute;top:80px;right:12px;width:36px;height:36px;border-radius:10px;background:linear-gradient(180deg,rgba(163,230,53,.22),rgba(132,204,22,.08));border:1.5px solid var(--g);display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;box-shadow:0 0 12px rgba(163,230,53,.35),inset 0 1px 1px rgba(255,255,255,.15),0 3px 0 #0a100a;transition:transform .08s,box-shadow .08s;z-index:10}
+.menu-btn:active{transform:translateY(2px);box-shadow:0 0 8px rgba(163,230,53,.3),0 1px 0 #0a100a}
 
 .whl{position:relative;width:276px;height:276px;margin:50px auto 10px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:radial-gradient(circle,#111726 52%,#0a0e17 100%);box-shadow:inset 0 0 22px rgba(0,0,0,.9)}
 .ext-ticks{position:absolute;inset:2px;border-radius:50%;background:repeating-conic-gradient(from -0.6deg,rgba(255,255,255,.18) 0deg 1.2deg,transparent 1.2deg 6deg);-webkit-mask-image:radial-gradient(circle,transparent 118px,#000 119px,#000 128px,transparent 129px);mask-image:radial-gradient(circle,transparent 118px,#000 119px,#000 128px,transparent 129px);pointer-events:none}
 .ext-maj{position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(from -0.8deg,rgba(255,255,255,.45) 0deg 1.6deg,transparent 1.6deg 30deg);-webkit-mask-image:radial-gradient(circle,transparent 117px,#000 118px,#000 132px,transparent 133px);mask-image:radial-gradient(circle,transparent 117px,#000 118px,#000 132px,transparent 133px);pointer-events:none}
 .rng{position:absolute;inset:24px;border-radius:50%;--half:85.5deg;--arc-color:#ffffff;background:conic-gradient(from 0deg,#1c2436 0deg calc(180deg - var(--half)),var(--arc-color) calc(180deg - var(--half)) calc(180deg + var(--half)),#1c2436 calc(180deg + var(--half)) 360deg);transition:--half .45s cubic-bezier(.22,1,.36,1);box-shadow:inset 0 0 14px rgba(0,0,0,.7)}
+
+.jps{position:absolute;inset:24px;border-radius:50%;z-index:3;pointer-events:none;display:none;filter:drop-shadow(0 0 10px #ffd700);animation:jpglow 1.2s infinite ease-in-out}
+@keyframes jpglow{0%,100%{opacity:.85}50%{opacity:1}}
 
 .inn{position:relative;width:162px;height:162px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#182032,#0c111b 75%);border:2px solid #2b364e;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:4;box-shadow:0 0 20px rgba(0,0,0,.85)}
 .ch{font-size:32px;font-weight:900;color:#fff; line-height:1.1;}
@@ -72,6 +75,9 @@ header{background:#0a100a;border-bottom:1px solid rgba(255,255,255,0.05);padding
 .win{color:var(--gr);text-shadow:0 0 12px rgba(34,197,94,.5)}.lose{color:var(--r)}
 .spark{position:absolute;width:6px;height:6px;border-radius:50%;pointer-events:none;z-index:20;animation:boom .85s ease-out forwards}
 @keyframes boom{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--tx),var(--ty)) scale(0);opacity:0}}
+
+.burst{position:absolute;left:50%;top:50%;width:0;height:0;z-index:30;pointer-events:none;}
+.burst .spark{left:-4px;top:-4px;width:8px;height:8px;z-index:30;}
 
 .go{position:relative;width:100%;height:54px;border:2px solid var(--g);border-radius:8px;background:rgba(20,29,20,.8);color:#fff;font-size:18px;font-weight:900;letter-spacing:2px;cursor:pointer;transition:all .2s;overflow:hidden;display:flex;align-items:center;justify-content:center;text-transform:uppercase;box-shadow:0 0 15px rgba(163,230,53,.2),inset 0 0 10px rgba(163,230,53,.1);font-family:sans-serif;outline:none;}
 .go:hover:not(:disabled){background:rgba(163,230,53,.2);box-shadow:0 0 25px rgba(163,230,53,.6),inset 0 0 20px rgba(163,230,53,.4);text-shadow:0 0 8px #fff}
@@ -156,8 +162,10 @@ input{width:100%;background:#081008;border:1px solid var(--b);border-radius:10px
 
     <div class="whl">
       <div class="ext-ticks"></div><div class="ext-maj"></div><div class="rng" id="r"></div>
+      <div class="jps" id="jps"></div>
       <div class="orb" id="o"><div class="chev"></div></div>
       <div class="inn"><div class="ch" id="c">47.5%</div><div class="wp" id="w">Выигрыш: 200 ₽</div></div>
+      <div class="burst" id="burst"></div>
     </div>
     <div class="st-wrap" id="sw"><div class="st" id="s"></div></div>
     <button class="go" id="g" onclick="spin()">АПГРЕЙД</button>
@@ -166,7 +174,7 @@ input{width:100%;background:#081008;border:1px solid var(--b);border-radius:10px
   <div class="card">
     <div class="grp"><label><span>Сумма для апгрейда</span></label><div class="bet-join"><input type="number" id="in" value="100" oninput="bet=Math.max(0,Math.floor(+this.value||0));upd()"><button type="button" class="max-btn" onclick="uiSnd(1);setB(bal)">Весь баланс</button></div></div>
     <div class="grp"><label><span>Множитель</span></label><div class="row" id="rm"><button class="btn act" onclick="uiSnd(1);setM(2)">x2</button><button class="btn" onclick="uiSnd(1);setM(3)">x3</button><button class="btn" onclick="uiSnd(1);setM(10)">x10</button></div></div>
-    <div class="grp" style="margin:0"><label><span>Или шанс победы</span></label><div class="row" id="rc"><button class="btn" onclick="uiSnd(2);setC(30)">30%</button><button class="btn" onclick="uiSnd(2);setC(50)">50%</button><button class="btn" onclick="uiSnd(2);setC(75)">75%</button></div></div>
+    <div class="grp" style="margin:0"><label><span>Шанс победы</span></label><div class="row" id="rc"><button class="btn" onclick="uiSnd(2);setC(30)">30%</button><button class="btn" onclick="uiSnd(2);setC(50)">50%</button><button class="btn" onclick="uiSnd(2);setC(75)">75%</button></div></div>
   </div>
 </div>
 <div class="snow-layer" id="snowLayer"></div>
@@ -191,6 +199,7 @@ const NG_ADMIN_HASH='MjI1NQ==';
 let bal=0, usr=null, accs={}, reqs=[], wreqs=[], promos={};
 let bet=100, md='m', val=2, ch=47.5, ml=2, sp=0, rot=0, fast=0, muted=Number(localStorage.getItem('ng_mt'))||0, rig=Number(localStorage.getItem('ng_rg'))||0, ac=null, lastTick=0;
 let snowOn=Number(localStorage.getItem('ng_snow'))||0;
+let jpActive=false, jpCenter=0, jpMult=1;
 
 function uKey(email) { return email.replace(/\./g, '_'); }
 function isAdminAccount(){return usr&&usr.m&&usr.m.toLowerCase()===ADM.toLowerCase()}
@@ -205,10 +214,72 @@ function tone(f,tp,d,dl,v){if(!ac)ac=new(window.AudioContext||window.webkitAudio
 function tsok(){let nowMs=performance.now();if(nowMs-lastTick<46)return;lastTick=nowMs;if(!ac)ac=new(window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();let n=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.setValueAtTime(620,n);o.frequency.exponentialRampToValueAtTime(190,n+.014);g.gain.setValueAtTime(.11,n);g.gain.exponentialRampToValueAtTime(.001,n+.015);o.connect(g);g.connect(ac.destination);o.start(n);o.stop(n+.017)}
 function uiSnd(k){try{vib(14);if(k===1){tone(580,'sine',.06,0,.14);tone(880,'sine',.08,.04,.12)}else if(k===2){tone(420,'triangle',.07,0,.15);tone(630,'triangle',.09,.04,.13)}else if(k===3){tone(740,'sine',.05,0,.13);tone(520,'sine',.06,.04,.11)}else if(k===4){tone(490,'sine',.06,0,.12)}else if(k===5){tone(320,'triangle',.09,0,.2);tone(640,'sine',.12,.05,.18);vib(35);setTimeout(()=>vib(22),45)}}catch(e){}}
 function snd(t){if(muted)return;try{if(t===0)tsok();else if(t===1){tone(523,'sine',.25,0,.2);tone(659,'sine',.25,.08,.2);tone(784,'sine',.3,.16,.2);tone(1046,'sine',.35,.24,.22);vib(30)}else{tone(210,'sawtooth',.25,0,.15);tone(155,'sawtooth',.3,.15,.15);vib(80)}}catch(e){}}
-function playFireworkSound() { if(muted) return; try { if(!ac)ac=new(window.AudioContext||window.webkitAudioContext)(); if(ac.state==='suspended')ac.resume(); let n = ac.currentTime; let o1 = ac.createOscillator(), g1 = ac.createGain(); o1.type = 'sine'; o1.frequency.setValueAtTime(150, n); o1.frequency.exponentialRampToValueAtTime(40, n + 0.3); g1.gain.setValueAtTime(0.3, n); g1.gain.exponentialRampToValueAtTime(0.01, n + 0.4); o1.connect(g1); g1.connect(ac.destination); o1.start(n); o1.stop(n + 0.4); let o2 = ac.createOscillator(), g2 = ac.createGain(); o2.type = 'square'; o2.frequency.setValueAtTime(800 + Math.random()*400, n + 0.1); g2.gain.setValueAtTime(0.05, n + 0.1); g2.gain.exponentialRampToValueAtTime(0.001, n + 0.6); o2.connect(g2); g2.connect(ac.destination); o2.start(n + 0.1); o2.stop(n + 0.7); vib([30, 50, 30]); } catch(e) {} }
-function fireworks(big){ let box = document.getElementById('w'); let cols = big ? ['#ffd700','#fff3a1','#f59e0b','#22c55e','#a3e635','#bef264'] : ['#ffd700','#22c55e','#4ade80','#a3e635','#bef264']; let cnt = big ? 40 : 25; playFireworkSound(); for(let i=0;i<cnt;i++){ let p=document.createElement('div'); p.className='spark'; let a=Math.random()*Math.PI*2, dist=(big?60:40)+Math.random()*(big?100:60); p.style.setProperty('--tx',Math.cos(a)*dist+'px'); p.style.setProperty('--ty',Math.sin(a)*dist+'px'); p.style.background=cols[i%cols.length]; p.style.boxShadow='0 0 8px '+cols[i%cols.length]; box.appendChild(p); setTimeout(()=>p.remove(),900); } }
+
+function playFireworkSound() {
+  if(muted) return;
+  try {
+    if(!ac)ac=new(window.AudioContext||window.webkitAudioContext)();
+    if(ac.state==='suspended')ac.resume();
+    let n=ac.currentTime;
+    let o1=ac.createOscillator(),g1=ac.createGain();
+    o1.type='sine'; o1.frequency.setValueAtTime(150,n); o1.frequency.exponentialRampToValueAtTime(40,n+0.3);
+    g1.gain.setValueAtTime(0.3,n); g1.gain.exponentialRampToValueAtTime(0.01,n+0.4);
+    o1.connect(g1); g1.connect(ac.destination); o1.start(n); o1.stop(n+0.4);
+    let o2=ac.createOscillator(),g2=ac.createGain();
+    o2.type='square'; o2.frequency.setValueAtTime(800+Math.random()*400,n+0.1);
+    g2.gain.setValueAtTime(0.05,n+0.1); g2.gain.exponentialRampToValueAtTime(0.001,n+0.6);
+    o2.connect(g2); g2.connect(ac.destination); o2.start(n+0.1); o2.stop(n+0.7);
+    // свист
+    let o3=ac.createOscillator(),g3=ac.createGain();
+    o3.type='sine';
+    o3.frequency.setValueAtTime(900,n);
+    o3.frequency.exponentialRampToValueAtTime(2400,n+0.6);
+    g3.gain.setValueAtTime(0.0001,n);
+    g3.gain.exponentialRampToValueAtTime(0.07,n+0.15);
+    g3.gain.exponentialRampToValueAtTime(0.0001,n+0.95);
+    o3.connect(g3); g3.connect(ac.destination); o3.start(n); o3.stop(n+1.0);
+    vib([30,50,30]);
+  } catch(e) {}
+}
+
+function fireworks(big){
+  let box=document.getElementById('burst');
+  let cols=big?['#ffd700','#fff7cc','#a3e635','#bef264','#22c55e','#ffffff']:['#ffd700','#22c55e','#4ade80','#a3e635','#bef264'];
+  let cnt=big?110:70;
+  playFireworkSound();
+  for(let i=0;i<cnt;i++){
+    let p=document.createElement('div'); p.className='spark';
+    let a=Math.random()*Math.PI*2;
+    let dist=(big?90:55)+Math.random()*(big?200:130);
+    let size=4+Math.random()*(big?8:6);
+    p.style.width=size+'px'; p.style.height=size+'px';
+    p.style.left=(-size/2)+'px'; p.style.top=(-size/2)+'px';
+    p.style.setProperty('--tx',Math.cos(a)*dist+'px');
+    p.style.setProperty('--ty',Math.sin(a)*dist+'px');
+    p.style.background=cols[i%cols.length];
+    p.style.boxShadow='0 0 10px '+cols[i%cols.length];
+    p.style.animationDuration=(0.9+Math.random()*0.5)+'s';
+    box.appendChild(p);
+    setTimeout(()=>p.remove(),1600);
+  }
+}
 
 function setArcColor(c){ const r=document.getElementById('r'); if(r) r.style.setProperty('--arc-color', c); }
+
+function rollJackpot(){
+  jpActive = Math.random() < 0.25;
+  let el=document.getElementById('jps');
+  if(!el) return;
+  if(jpActive){
+    jpCenter = Math.random()*360;
+    jpMult = 1 + Math.floor(Math.random()*50);
+    let a=((jpCenter-9)%360+360)%360;
+    el.style.display='block';
+    el.style.background = 'conic-gradient(from '+a+'deg, #b45309 0deg, #ffd700 4deg, #fff7cc 9deg, #ffd700 14deg, #b45309 18deg, transparent 18deg 360deg)';
+  } else {
+    el.style.display='none';
+  }
+}
 
 function applySnow(){
   const l=document.getElementById('snowLayer');
@@ -263,6 +334,10 @@ function spin(){
   else { target=Math.random()*360; }
 
   let diff=Math.abs(((target-180+540)%360)-180); let ok = diff<=half;
+  let jpDiff=999;
+  if(jpActive){ jpDiff=Math.abs(target-jpCenter); if(jpDiff>180)jpDiff=360-jpDiff; }
+  let jpHit = jpActive && jpDiff<=9;
+
   let sr=rot, d=target-(rot%360); if(d<0)d+=360; let turns=fast?720:1080, dur=fast?1650:8500, tr=rot+turns+d, t0=performance.now(), ls=Math.floor(sr/18);
   
   function an(now){
@@ -272,13 +347,17 @@ function spin(){
     if(p<1)requestAnimationFrame(an);
     else{
       rot=tr; sp=0; gb.disabled=0; gb.textContent='АПГРЕЙД';
-      if(ok){
+      if(jpHit){
+        let w=Math.round(bet*jpMult); bal+=w; saveBal(bal); snd(1); setArcColor('#ffd700');
+        st.className='st win'; st.textContent='💎 ДЖЕКПОТ x'+jpMult+'! +'+w+' ₽'; fireworks(1);
+      } else if(ok){
         let w=Math.round(bet*ml); bal+=w; saveBal(bal); snd(1); setArcColor('#22c55e');
         st.className='st win'; st.textContent='ПОБЕДА! +'+w+' ₽'; fireworks(0);
-      }else{
+      } else {
         snd(2); setArcColor('#ef4444');
         st.className='st lose'; st.textContent='НЕ ПОВЕЗЛО!';
       }
+      rollJackpot();
     }
   }
   requestAnimationFrame(an);
@@ -321,7 +400,7 @@ function subW(){let s=Math.floor(+document.getElementById('ws').value||0),ph=doc
 function confW(id){db.ref('wreqs/'+id).remove();snd(1);oPr();let st=document.getElementById('s');st.className='st win';st.textContent='Перевод получен!';}
 function out(){usr=null;bal=0;sessionStorage.removeItem('ng_as');sv();cl();}
 function cl(){document.getElementById('md').classList.remove('show')}
-sv();upd();rSnd();applySnow();
+sv();upd();rSnd();applySnow();rollJackpot();
 </script>
 </body>
 </html>
