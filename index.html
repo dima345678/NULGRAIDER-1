@@ -16,10 +16,10 @@
 body{background:#0d0818;color:#f8fafc;min-height:100vh;padding-bottom:24px;overflow-x:hidden;touch-action:pan-x pan-y;}
 header{background:#0d0818;border-bottom:1px solid rgba(255,255,255,0.05);padding:20px 12px 15px;display:flex;justify-content:center}
 
-/* --- ШАПКА С ОГРОМНЫМ ЛОГОТИПОМ --- */
+/* --- ШАПКА С НОВЫМ ЛОГОТИПОМ (УМЕНЬШЕН) --- */
 .top-brand{display:flex;align-items:center;justify-content:center;width:100%}
 .logo-wrapper { position: relative; display: flex; justify-content: center; width: 100%; margin-top: 10px; margin-bottom: 10px; }
-.logo-img { display: block; max-width: 380px; width: 100%; height: auto; mix-blend-mode: screen; filter: drop-shadow(0 0 20px rgba(168, 85, 247, 0.4)); }
+.logo-img { display: block; max-width: 300px; width: 100%; height: auto; mix-blend-mode: screen; filter: drop-shadow(0 0 20px rgba(168, 85, 247, 0.4)); }
 
 /* --- ИНТЕРФЕЙС --- */
 .ava{width:24px;height:24px;border-radius:50%;background:var(--g);color:#000;font-weight:900;font-size:13px;display:flex;align-items:center;justify-content:center}
@@ -48,7 +48,7 @@ header{background:#0d0818;border-bottom:1px solid rgba(255,255,255,0.05);padding
 .whl{position:relative;width:276px;height:276px;margin:50px auto 10px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:radial-gradient(circle,#111726 52%,#0a0e17 100%);box-shadow:inset 0 0 22px rgba(0,0,0,.9)}
 .ext-ticks{position:absolute;inset:2px;border-radius:50%;background:repeating-conic-gradient(from -0.6deg,rgba(255,255,255,.18) 0deg 1.2deg,transparent 1.2deg 6deg);-webkit-mask-image:radial-gradient(circle,transparent 118px,#000 119px,#000 128px,transparent 129px);mask-image:radial-gradient(circle,transparent 118px,#000 119px,#000 128px,transparent 129px);pointer-events:none}
 .ext-maj{position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(from -0.8deg,rgba(255,255,255,.45) 0deg 1.6deg,transparent 1.6deg 30deg);-webkit-mask-image:radial-gradient(circle,transparent 117px,#000 118px,#000 132px,transparent 133px);mask-image:radial-gradient(circle,transparent 117px,#000 118px,#000 132px,transparent 133px);pointer-events:none}
-.rng{position:absolute;inset:24px;border-radius:50%;--half:85.5deg;background:conic-gradient(from 0deg,#1c2436 0deg calc(180deg - var(--half)),#ffffff calc(180deg - var(--half)) calc(180deg + var(--half)),#1c2436 calc(180deg + var(--half)) 360deg);transition:--half .45s cubic-bezier(.22,1,.36,1);box-shadow:inset 0 0 14px rgba(0,0,0,.7)}
+.rng{position:absolute;inset:24px;border-radius:50%;--half:85.5deg;--arc-color:#ffffff;background:conic-gradient(from 0deg,#1c2436 0deg calc(180deg - var(--half)),var(--arc-color) calc(180deg - var(--half)) calc(180deg + var(--half)),#1c2436 calc(180deg + var(--half)) 360deg);transition:--half .45s cubic-bezier(.22,1,.36,1);box-shadow:inset 0 0 14px rgba(0,0,0,.7)}
 
 .mys-tag{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);background:#140c02;border:2px solid #ffd700;color:#ffd700;font-size:22px;font-weight:900;width:34px;height:34px;border-radius:8px;display:flex;align-items:center;justify-content:center;z-index:5;box-shadow:0 0 15px rgba(255,180,0,.8),inset 0 0 8px rgba(255,215,0,.6);pointer-events:none;transition:opacity .35s;animation:myspulse 1.5s infinite ease-in-out}
 @keyframes myspulse{0%,100%{transform:translateX(-50%) scale(1);box-shadow:0 0 15px rgba(255,180,0,.8),inset 0 0 8px rgba(255,215,0,.6)}50%{transform:translateX(-50%) scale(1.15);box-shadow:0 0 25px rgba(255,180,0,1),inset 0 0 12px rgba(255,215,0,1)}}
@@ -57,13 +57,13 @@ header{background:#0d0818;border-bottom:1px solid rgba(255,255,255,0.05);padding
 .ch{font-size:32px;font-weight:900;color:#fff; line-height:1.1;}
 .wp{font-size:12px;color:#ffffff;font-weight:700;margin-top:3px;text-shadow:0 0 6px rgba(255,255,255,.4); position:relative; z-index:10;}
 
-/* --- МЕЧ ВМЕСТО СТРЕЛКИ (РАЗМЕР 1.7) --- */
+/* --- МЕЧ ВМЕСТО СТРЕЛКИ (РАЗМЕР 1.4) --- */
 .orb{position:absolute;inset:24px;border-radius:50%;z-index:6;pointer-events:none}
 .chev{
     position: absolute;
-    top: -30px; 
+    top: -26px; 
     left: 50%;
-    transform: translateX(-50%) rotate(180deg) scale(1.7); /* Размер 1.7 */
+    transform: translateX(-50%) rotate(180deg) scale(1.4);
     width: 32px; 
     height: 70px; 
     background-image: url('22fae594a3f5b7ba72fa6887381ca7d1a60824d22212c6d384916552df9cda12.png');
@@ -106,7 +106,7 @@ input{width:100%;background:#0a0517;border:1px solid var(--b);border-radius:10px
 .btn.actg{border-color:#38bdf8;color:#38bdf8;background:rgba(56,189,248,.15)}
 .mod{display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:50;align-items:center;justify-content:center;padding:14px}
 .mod.show{display:flex}
-.mb{position:relative;background:var(--c);border:1px solid var(--b);border-radius:18px;padding:22px 18px;width:100%;max-width:380px;text-align:center;max-height:90vh;overflow-y:auto;box-shadow:0 18px 45px rgba(0,0,0,.8);color:#f8fafc}
+.mb{position:relative;z-index:2;background:var(--c);border:1px solid var(--b);border-radius:18px;padding:22px 18px;width:100%;max-width:380px;text-align:center;max-height:90vh;overflow-y:auto;box-shadow:0 18px 45px rgba(0,0,0,.8);color:#f8fafc}
 .mb h3{margin-bottom:6px;font-size:18px}.mb p{font-size:12px;color:var(--m);margin-bottom:12px}.mb input{margin-bottom:8px}
 .x-cl{position:absolute;top:14px;right:14px;width:30px;height:30px;border-radius:8px;background:var(--l);border:1px solid var(--b);color:var(--m);font-weight:900;font-size:14px;cursor:pointer}
 .rb{background:#130a22;border:1px solid var(--b);border-radius:9px;padding:9px 11px;font-size:13px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;text-align:left}
@@ -131,14 +131,19 @@ input{width:100%;background:#0a0517;border:1px solid var(--b);border-radius:10px
 .nav-item:active{transform:scale(.98)}
 .nav-item.act-nav{border-color:var(--g);background:rgba(168,85,247,.14);color:var(--g)}
 .w-full{width:100%;padding:12px;border:0;border-radius:10px;font-weight:800;font-size:13px;cursor:pointer;margin-top:10px}
+
+/* --- СНЕГ В МЕНЮ --- */
+.snow-layer{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:1}
+.snowflake{position:absolute;top:-12px;color:#fff;opacity:.85;animation:snowFall linear infinite;user-select:none;line-height:1}
+@keyframes snowFall{0%{transform:translateY(-12px) rotate(0deg)}100%{transform:translateY(110vh) rotate(360deg)}}
 </style>
 </head>
 <body>
 <header>
   <div class="top-brand">
     <div class="logo-wrapper">
-      <!-- Логотип -->
-      <img src="3856d7f6a8032a703d93f682454d52ee8651bb788c2baf45b4928ed689989602.png" alt="NULGRAIDER" class="logo-img">
+      <!-- Новый логотип -->
+      <img src="d9e976a149edf3bd036ada76107b65446b11da8310130a757403286767e127ff.png" alt="NULGRAIDER" class="logo-img">
     </div>
   </div>
 </header>
@@ -176,7 +181,7 @@ input{width:100%;background:#0a0517;border:1px solid var(--b);border-radius:10px
     <div class="grp" style="margin:0"><label><span>Или шанс победы</span></label><div class="row" id="rc"><button class="btn" onclick="uiSnd(2);setC(30)">30%</button><button class="btn" onclick="uiSnd(2);setC(50)">50%</button><button class="btn" onclick="uiSnd(2);setC(75)">75%</button></div></div>
   </div>
 </div>
-<div class="mod" id="md" onclick="if(event.target===this)cl()"><div class="mb" id="mc"></div></div>
+<div class="mod" id="md" onclick="if(event.target===this)cl()"><div class="snow-layer" id="snowLayer"></div><div class="mb" id="mc"></div></div>
 
 <script>
 let lastTouchEnd = 0;
@@ -197,6 +202,7 @@ const NG_ADMIN_HASH='MjI1NQ==';
 let bal=0, usr=null, accs={}, reqs=[], wreqs=[], promos={};
 let bet=100, md='m', val=2, ch=47.5, ml=2, sp=0, rot=0, fast=0, muted=Number(localStorage.getItem('ng_mt'))||0, rig=Number(localStorage.getItem('ng_rg'))||0, rigSeries=Number(localStorage.getItem('ng_rgs'))||0, ac=null, lastTick=0;
 let seriesActive=false, seriesStep=0, seriesBet=0, seriesMaxSteps=15, savedMd='m', savedVal=2;
+let snowOn=Number(localStorage.getItem('ng_snow'))||0;
 
 function uKey(email) { return email.replace(/\./g, '_'); }
 function isAdminAccount(){return usr&&usr.m&&usr.m.toLowerCase()===ADM.toLowerCase()}
@@ -214,6 +220,12 @@ function snd(t){if(muted)return;try{if(t===0)tsok();else if(t===1){tone(523,'sin
 function playFireworkSound() { if(muted) return; try { if(!ac)ac=new(window.AudioContext||window.webkitAudioContext)(); if(ac.state==='suspended')ac.resume(); let n = ac.currentTime; let o1 = ac.createOscillator(), g1 = ac.createGain(); o1.type = 'sine'; o1.frequency.setValueAtTime(150, n); o1.frequency.exponentialRampToValueAtTime(40, n + 0.3); g1.gain.setValueAtTime(0.3, n); g1.gain.exponentialRampToValueAtTime(0.01, n + 0.4); o1.connect(g1); g1.connect(ac.destination); o1.start(n); o1.stop(n + 0.4); let o2 = ac.createOscillator(), g2 = ac.createGain(); o2.type = 'square'; o2.frequency.setValueAtTime(800 + Math.random()*400, n + 0.1); g2.gain.setValueAtTime(0.05, n + 0.1); g2.gain.exponentialRampToValueAtTime(0.001, n + 0.6); o2.connect(g2); g2.connect(ac.destination); o2.start(n + 0.1); o2.stop(n + 0.7); vib([30, 50, 30]); } catch(e) {} }
 function fireworks(big){ let box = document.getElementById('w'); let cols = big ? ['#ffd700','#fff3a1','#f59e0b','#22c55e','#a855f7','#38bdf8'] : ['#ffd700','#22c55e','#4ade80','#38bdf8','#a855f7']; let cnt = big ? 40 : 25; playFireworkSound(); for(let i=0;i<cnt;i++){ let p=document.createElement('div'); p.className='spark'; let a=Math.random()*Math.PI*2, dist=(big?60:40)+Math.random()*(big?100:60); p.style.setProperty('--tx',Math.cos(a)*dist+'px'); p.style.setProperty('--ty',Math.sin(a)*dist+'px'); p.style.background=cols[i%cols.length]; p.style.boxShadow='0 0 8px '+cols[i%cols.length]; box.appendChild(p); setTimeout(()=>p.remove(),900); } }
 
+function setArcColor(c){ const r=document.getElementById('r'); if(r) r.style.setProperty('--arc-color', c); }
+
+function clearSnow(){ const l=document.getElementById('snowLayer'); if(l) l.innerHTML=''; }
+function startSnow(){ const l=document.getElementById('snowLayer'); if(!l) return; l.innerHTML=''; for(let i=0;i<35;i++){ let f=document.createElement('div'); f.className='snowflake'; f.textContent='❄'; f.style.left=Math.random()*100+'%'; f.style.fontSize=(6+Math.random()*10)+'px'; f.style.opacity=(0.3+Math.random()*0.7); f.style.animationDuration=(4+Math.random()*6)+'s'; f.style.animationDelay=(-Math.random()*8)+'s'; l.appendChild(f);} }
+function togSnow(){ snowOn=snowOn?0:1; localStorage.setItem('ng_snow',snowOn); uiSnd(3); oMenu(); }
+
 db.ref('promos').on('value', s => { promos = s.val() || {}; if(isAdminAccount()) rAdm(); });
 db.ref('reqs').on('value', s => { reqs = Object.values(s.val() || {}); sv(); if(isAdminAccount()) rAdm(); });
 db.ref('wreqs').on('value', s => { wreqs = Object.values(s.val() || {}); sv(); if(isAdminAccount()) rAdm(); });
@@ -227,13 +239,14 @@ function togMute(){muted=muted?0:1;localStorage.setItem('ng_mt',muted);rSnd();if
 function setB(v){if(!sp&&!seriesActive){bet=Math.max(1,Math.floor(v));document.getElementById('in').value=bet;upd()}}
 function setM(m){if(!sp&&!seriesActive){md='m';val=m;upd()}}
 function setC(c){if(!sp&&!seriesActive){md='c';val=c;upd()}}
-function upd(){ if(seriesActive)return; document.querySelectorAll('#rm .btn').forEach(e=>e.classList.toggle('act',md==='m'&&e.textContent==='x'+val)); document.querySelectorAll('#rc .btn').forEach(e=>e.classList.toggle('actg',md==='c'&&parseInt(e.textContent)===val)); if(md==='m'){ml=val;ch=+(95/val).toFixed(1)}else{ch=val;ml=+(95/val).toFixed(2)} let half=(ch/100)*180; document.getElementById('r').style.setProperty('--half',half+'deg'); document.getElementById('c').textContent=ch+'%'; document.getElementById('w').textContent='Выигрыш: '+Math.round(bet*ml)+' ₽'; }
+function upd(){ if(seriesActive)return; document.querySelectorAll('#rm .btn').forEach(e=>e.classList.toggle('act',md==='m'&&e.textContent==='x'+val)); document.querySelectorAll('#rc .btn').forEach(e=>e.classList.toggle('actg',md==='c'&&parseInt(e.textContent)===val)); if(md==='m'){ml=val;ch=+(95/val).toFixed(1)}else{ch=val;ml=+(95/val).toFixed(2)} let half=(ch/100)*180; document.getElementById('r').style.setProperty('--half',half+'deg'); document.getElementById('c').textContent=ch+'%'; document.getElementById('w').textContent='Выигрыш: '+Math.round(bet*ml)+' ₽'; setArcColor('#ffffff'); }
 function easeSlow(t){return t<.5?8*t*t*t*t:1-Math.pow(-2*t+2,4)/2}
 function easeFast(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
 
 function spin(){
   if(sp)return; if(!usr)return oLg();
   if(!seriesActive){ if(bet<=0)return alert('Введи сумму!'); if(bet>bal)return openDep(); bal-=bet; saveBal(bal); } else { bet=seriesBet; }
+  setArcColor('#ffffff');
   if(seriesActive) { ch = 47.5; ml = 2; let half = (ch / 100) * 180; document.getElementById('r').style.setProperty('--half', half + 'deg'); document.getElementById('c').textContent = ch + '%'; document.getElementById('w').textContent = 'Выигрыш: ' + Math.round(bet * ml) + ' ₽'; }
   uiSnd(5); sp=1; sv();
   
@@ -257,34 +270,35 @@ function spin(){
       rot=tr; sp=0; gb.disabled=0;
       if(seriesActive){
         if(ok){
-          let w=Math.round(bet*2); let profit = w - bet; bal += profit; saveBal(bal); snd(1); seriesStep++;
+          let w=Math.round(bet*2); let profit = w - bet; bal += profit; saveBal(bal); snd(1); seriesStep++; setArcColor('#22c55e');
           st.className='st win'; st.textContent='УДВОЕНИЕ! +'+profit+' ₽'; fireworks(seriesStep>=4); seriesBet=w;
           if(seriesStep>=seriesMaxSteps){endSeries(true)} else{gb.textContent='СЕРИЯ x2';setTimeout(()=>spin(),700)}
-        }else{ snd(2); st.className='st lose'; st.textContent='СЕРИЯ ЗАВЕРШЕНА. Выигрыш сохранён!'; endSeries(false); }
+        }else{ snd(2); st.className='st lose'; setArcColor('#ef4444'); st.textContent='СЕРИЯ ЗАВЕРШЕНА. Выигрыш сохранён!'; endSeries(false); }
       }else if(isSeriesTrigger){
-        snd(1); fireworks(1); savedMd=md; savedVal=val; seriesActive=true;
+        snd(1); fireworks(1); savedMd=md; savedVal=val; seriesActive=true; setArcColor('#22c55e');
         let w=Math.round(bet*ml); bal+=w; saveBal(bal); seriesBet=w;
         st.className='st win'; st.textContent='🎰 СЕРИЯ! Выигрыш +'+w+' ₽';
         document.getElementById('r').style.setProperty('--half', '85.5deg'); document.getElementById('c').textContent = '47.5%'; document.getElementById('w').textContent = 'Выигрыш: ' + Math.round(w * 2) + ' ₽';
         gb.textContent='СЕРИЯ x2'; setTimeout(()=>spin(),1200);
       }else if(ok){
-        let w=Math.round(bet*ml); bal+=w; saveBal(bal); snd(1); st.className='st win'; st.textContent='ПОБЕДА! +'+w+' ₽'; fireworks(0); gb.textContent='АПГРЕЙД';
-      }else{ snd(2); st.className='st lose'; st.textContent='НЕ ПОВЕЗЛО!'; gb.textContent='АПГРЕЙД'; }
+        let w=Math.round(bet*ml); bal+=w; saveBal(bal); snd(1); setArcColor('#22c55e'); st.className='st win'; st.textContent='ПОБЕДА! +'+w+' ₽'; fireworks(0); gb.textContent='АПГРЕЙД';
+      }else{ snd(2); st.className='st lose'; setArcColor('#ef4444'); st.textContent='НЕ ПОВЕЗЛО!'; gb.textContent='АПГРЕЙД'; }
     }
   }
   requestAnimationFrame(an);
 }
 function endSeries(won){
   seriesActive=false; seriesStep=0; seriesBet=0; md=savedMd; val=savedVal;
+  setArcColor(won?'#22c55e':'#ef4444');
   let gb=document.getElementById('g'); gb.textContent='АПГРЕЙД'; let st=document.getElementById('s');
   if(won){st.className='st win';st.textContent='🏆 СЕРИЯ ЗАВЕРШЕНА! Вы забрали выигрыш.';fireworks(1);snd(1)}
   upd(); sv();
 }
 
 function cpTxt(b,txt){uiSnd(4);navigator.clipboard.writeText(txt).then(()=>{b.textContent='Скопировано!';setTimeout(()=>b.textContent='Копировать',1500)}).catch(()=>alert(txt))}
-function openDep(){if(sp||seriesActive)return;if(!usr)return oLg();document.getElementById('mc').innerHTML='<button class="x-cl" onclick="uiSnd(4);cl()">✕</button><h3>Пополнение по СБП</h3><p>Переведи нужную сумму по номеру телефона и нажми «Я перевёл»</p><div class="rb"><div><div style="font-size:11px;color:var(--m)">Номер СБП:</div><b>'+PH+'</b></div><button class="cb" onclick="cpTxt(this,RAW)">Копировать</button></div><input type="number" id="ds" value="500" placeholder="Сумма (₽)"><div class="ma"><button style="background:#2a1a45;color:#fff" onclick="uiSnd(4);cl()">Отмена</button><button style="background:#22c55e;color:#000" onclick="uiSnd(4);sReq()">Я перевёл</button></div>';document.getElementById('md').classList.add('show')}
+function openDep(){if(sp||seriesActive)return;if(!usr)return oLg();clearSnow();document.getElementById('mc').innerHTML='<button class="x-cl" onclick="uiSnd(4);cl()">✕</button><h3>Пополнение по СБП</h3><p>Переведи нужную сумму по номеру телефона и нажми «Я перевёл»</p><div class="rb"><div><div style="font-size:11px;color:var(--m)">Номер СБП:</div><b>'+PH+'</b></div><button class="cb" onclick="cpTxt(this,RAW)">Копировать</button></div><input type="number" id="ds" value="500" placeholder="Сумма (₽)"><div class="ma"><button style="background:#2a1a45;color:#fff" onclick="uiSnd(4);cl()">Отмена</button><button style="background:#22c55e;color:#000" onclick="uiSnd(4);sReq()">Я перевёл</button></div>';document.getElementById('md').classList.add('show')}
 function sReq(){let s=Math.floor(+document.getElementById('ds').value||0);if(s<10)return alert('Минимум 10 ₽');let c=Math.floor(1000+Math.random()*9000);let r={id:Date.now(),c:c,s:s,n:usr.n,email:usr.m};db.ref('reqs/'+r.id).set(r);document.getElementById('mc').innerHTML='<h3 style="color:var(--g)">Заявка #'+c+' создана!</h3><p>Сумма: <b>'+s+' ₽</b>. Ожидайте подтверждения.</p><div class="ma"><button style="background:var(--g);color:#000" onclick="uiSnd(4);cl()">Понятно</button></div>'}
-function openAdm(){if(!isAdminAccount())return;let p=prompt('Пароль админа:');if(!ngCheckPass(p))return alert('Неверный пароль!');ngGrantAdmin();rAdm();document.getElementById('md').classList.add('show')}
+function openAdm(){if(!isAdminAccount())return;let p=prompt('Пароль админа:');if(!ngCheckPass(p))return alert('Неверный пароль!');ngGrantAdmin();clearSnow();rAdm();document.getElementById('md').classList.add('show')}
 function togRig(){rig=rig?0:1;localStorage.setItem('ng_rg',rig);uiSnd(1);rAdm()}
 function togRigSeries(){rigSeries=rigSeries?0:1;localStorage.setItem('ng_rgs',rigSeries);uiSnd(1);rAdm()}
 function togInf(){let cb=document.getElementById('pinf'),inp=document.getElementById('npl');inp.disabled=cb.checked;if(cb.checked)inp.value=''}
@@ -306,20 +320,20 @@ function app(id){let r=reqs.find(x=>x.id===id);if(r){let uK=uKey(r.email);db.ref
 function rej(id){db.ref('reqs/'+id).remove();uiSnd(4);}
 function payW(id){db.ref('wreqs/'+id+'/paid').set(1);snd(1);}
 function rejW(id){let w=wreqs.find(x=>x.id===id);if(w){let uK=uKey(w.email);db.ref('users/'+uK+'/bal').transaction(b => (b||0) + w.gross);db.ref('wreqs/'+id).remove();uiSnd(4);}}
-function oMenu(){let sub=usr?usr.n:'Войти или регистрация';document.getElementById('mc').innerHTML='<button class="x-cl" onclick="uiSnd(4);cl()">✕</button><h3 style="margin-bottom:14px">Навигация</h3><button class="nav-item act-nav" onclick="uiSnd(3);cl()"><span>⚡ Апгрейды</span><span>→</span></button><button class="nav-item" onclick="uiSnd(3);usr?oPr():oLg()"><span>👤 Профиль</span><span style="font-size:12px;color:var(--m);font-weight:700">'+sub+'</span></button>';document.getElementById('md').classList.add('show')}
-function oLg(isReg){document.getElementById('mc').innerHTML='<button class="x-cl" onclick="uiSnd(4);cl()">✕</button><h3>'+(isReg?'Регистрация':'Вход в аккаунт')+'</h3><p>'+(isReg?'Создай аккаунт за 5 секунд':'Войди по своей почте и паролю')+'</p>'+(isReg?'<input id="gn" placeholder="Ваш никнейм">':'')+'<input id="gm" type="email" placeholder="Почта (Email)"><input id="gp" type="password" placeholder="Пароль"><div class="ma"><button style="background:#22c55e;color:#000" onclick="uiSnd(4);'+(isReg?'doReg()':'doLog()')+'">'+(isReg?'Создать аккаунт':'Войти')+'</button></div><div style="margin-top:12px;font-size:12px;color:var(--m);cursor:pointer" onclick="oLg('+(!isReg)+')">'+(isReg?'Уже есть аккаунт? <b>Войти</b>':'Нет аккаунта? <b>Зарегистрироваться</b>')+'</div>';document.getElementById('md').classList.add('show')}
+function oMenu(){let sub=usr?usr.n:'Войти или регистрация';document.getElementById('mc').innerHTML='<button class="x-cl" onclick="uiSnd(4);cl()">✕</button><h3 style="margin-bottom:14px">Навигация</h3><button class="nav-item act-nav" onclick="uiSnd(3);cl()"><span>⚡ Апгрейды</span><span>→</span></button><button class="nav-item" onclick="uiSnd(3);usr?oPr():oLg()"><span>👤 Профиль</span><span style="font-size:12px;color:var(--m);font-weight:700">'+sub+'</span></button><button class="nav-item" onclick="uiSnd(3);togSnow()"><span>❄️ Снег в меню</span><span style="font-size:12px;color:'+(snowOn?'var(--gr)':'var(--m)')+';font-weight:700">'+(snowOn?'ВКЛ':'ВЫКЛ')+'</span></button>';document.getElementById('md').classList.add('show'); if(snowOn) startSnow(); else clearSnow();}
+function oLg(isReg){clearSnow();document.getElementById('mc').innerHTML='<button class="x-cl" onclick="uiSnd(4);cl()">✕</button><h3>'+(isReg?'Регистрация':'Вход в аккаунт')+'</h3><p>'+(isReg?'Создай аккаунт за 5 секунд':'Войди по своей почте и паролю')+'</p>'+(isReg?'<input id="gn" placeholder="Ваш никнейм">':'')+'<input id="gm" type="email" placeholder="Почта (Email)"><input id="gp" type="password" placeholder="Пароль"><div class="ma"><button style="background:#22c55e;color:#000" onclick="uiSnd(4);'+(isReg?'doReg()':'doLog()')+'">'+(isReg?'Создать аккаунт':'Войти')+'</button></div><div style="margin-top:12px;font-size:12px;color:var(--m);cursor:pointer" onclick="oLg('+(!isReg)+')">'+(isReg?'Уже есть аккаунт? <b>Войти</b>':'Нет аккаунта? <b>Зарегистрироваться</b>')+'</div>';document.getElementById('md').classList.add('show')}
 function doLog(){let m=document.getElementById('gm').value.trim().toLowerCase(),p=document.getElementById('gp').value;if(!m||!p)return alert('Введи почту и пароль!');let uK=uKey(m);db.ref('users/'+uK).once('value').then(snap=>{let u=snap.val();if(!u)return alert('Аккаунт не найден!');if(u.p!==p)return alert('Неверный пароль!');sessionStorage.removeItem('ng_as');usr={m:m,n:u.n,up:u.up||[]};bal=u.bal||0;sv();cl();});}
 function doReg(){ let n=document.getElementById('gn').value.trim()||'Player',m=document.getElementById('gm').value.trim().toLowerCase(),p=document.getElementById('gp').value; if(!m||p.length<4)return alert('Введи почту и пароль (минимум 4 символа)!'); let uK=uKey(m); db.ref('users/'+uK).once('value').then(snap=>{ if(snap.exists())return alert('Эта почта уже зарегистрирована!'); let code = Math.floor(1000 + Math.random() * 9000); let pendingUser = {m:m, n:n, p:p, code:code, time: Date.now()}; db.ref('pending_users/'+uK).set(pendingUser).then(()=>{ if (emailjs && EMAILJS_SERVICE_ID !== "YOUR_SERVICE_ID") { emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, { to_email: m, message: code }).then(() => { showVerifyScreen(uK, m); }).catch((err) => { console.error("Email error:", err); alert("Ошибка отправки. Ваш код: " + code); showVerifyScreen(uK, m); }); } else { alert("EmailJS не настроен! Тестовый код: " + code); showVerifyScreen(uK, m); } }); }); }
 function showVerifyScreen(uK, m) { document.getElementById('mc').innerHTML = '<button class="x-cl" onclick="uiSnd(4);cl()">✕</button><h3>Подтверждение</h3><p>Мы отправили код на <b>'+m+'</b>. Введите его ниже:</p><input id="vcode" type="number" placeholder="Код из письма"><div class="ma"><button style="background:#22c55e;color:#000" onclick="verifyEmail(\''+uK+'\')">Подтвердить</button></div>'; }
 function verifyEmail(uK) { let code = document.getElementById('vcode').value.trim(); if (!code) return alert('Введите код!'); db.ref('pending_users/'+uK).once('value').then(snap=>{ let u = snap.val(); if (!u) return alert('Ошибка! Попробуйте зарегистрироваться заново.'); if (u.code != code) return alert('Неверный код! Попробуйте ещё раз.'); let newUser = {m: u.m, n: u.n, p: u.p, bal: 0, up: []}; db.ref('users/'+uK).set(newUser).then(()=>{ db.ref('pending_users/'+uK).remove(); sessionStorage.removeItem('ng_as'); usr={m:u.m, n:u.n, up:[]}; bal=0; sv(); snd(1); cl(); alert('Аккаунт успешно подтверждён!'); }); }); }
 function usePromo(){let c=document.getElementById('pinp').value.trim().toUpperCase();if(!c)return;db.ref('promos/'+c).once('value').then(snap=>{let p=snap.val();if(!p||p.left<1)return alert('Промокод не найден или закончились активации!');let up=usr.up||[];if(up.includes(c))return alert('Вы уже активировали этот промокод!');let add=p.sum;if(p.left<999999){db.ref('promos/'+c+'/left').transaction(l => l>0?l-1:0);}up.push(c);usr.up=up;db.ref('users/'+uKey(usr.m)+'/up').set(up);bal+=add;saveBal(bal);snd(1);oPr('Промокод активирован! +'+add+' ₽');});}
-function oPr(msg){ let wh=wreqs.length?'<div class="p-sec"><div class="p-lbl">Заявки на вывод</div>'+wreqs.filter(w=>w.email===usr.m).map(w=>'<div class="ri"><div style="display:flex;justify-content:space-between"><b>#'+w.c+' • '+w.net+' ₽</b><span style="color:'+(w.paid?'var(--gr)':'var(--g)')+'">'+(w.paid?'Переведено':'В обработке')+'</span></div>'+(w.paid?'<button class="w-full" style="background:var(--gr);color:#000;padding:8px" onclick="confW('+w.id+')">Подтвердить получение</button>':'')+'</div>').join('')+'</div>':''; let lt=usr.n.charAt(0).toUpperCase(); document.getElementById('mc').innerHTML='<button class="x-cl" onclick="uiSnd(4);cl()">✕</button><div class="ava" style="width:56px;height:56px;font-size:24px;margin:2px auto 12px">'+lt+'</div><h3 style="margin-bottom:4px">'+usr.n+'</h3><p style="margin-bottom:0">'+usr.m+'</p><div class="p-sec"><div class="p-bal"><div style="font-size:11px;color:var(--m);margin-bottom:4px">Ваш игровой баланс</div><div style="font-size:26px;font-weight:900;color:var(--gr)">'+Math.floor(bal)+' ₽</div></div></div><div class="p-sec"><div class="p-lbl">Промокод</div><div class="promo-row"><input id="pinp" placeholder="Введите промокод"><button onclick="usePromo()">ОК</button></div>'+(msg?'<div class="p-msg">'+msg+'</div>':'')+'</div>'+wh+'<div class="p-sec" style="margin-top:18px"><button class="w-full" style="margin-top:0;background:linear-gradient(180deg,#ffd700,#f59e0b);color:#1a1100" onclick="uiSnd(4);openW()">Вывести деньги</button><button class="w-full" style="background:#1c2333;border:1px solid var(--b);color:var(--r)" onclick="uiSnd(4);out()">Выйти</button></div>'; document.getElementById('md').classList.add('show'); }
-function openW(){if(sp||seriesActive)return;if(bal<100)return alert('Минимальная сумма для вывода — 100 ₽');document.getElementById('mc').innerHTML='<button class="x-cl" onclick="uiSnd(4);cl()">✕</button><h3>Вывод средств</h3><p>Комиссия <b>5%</b>. Введите сумму и номер телефона СБП.</p><input type="number" id="ws" value="'+Math.floor(bal)+'" min="100" oninput="calcW()" placeholder="Сумма вывода (₽)"><div id="wcalc" style="font-size:12px;color:var(--g);font-weight:800;margin-bottom:10px">К зачислению: '+Math.floor(bal*0.95)+' ₽</div><input type="tel" id="wph" placeholder="Ваш номер телефона (СБП)"><div class="ma"><button style="background:#283147;color:#fff" onclick="uiSnd(4);oPr()">Назад</button><button style="background:var(--gr);color:#000" onclick="subW()">Вывести</button></div>'}
+function oPr(msg){ clearSnow(); let wh=wreqs.length?'<div class="p-sec"><div class="p-lbl">Заявки на вывод</div>'+wreqs.filter(w=>w.email===usr.m).map(w=>'<div class="ri"><div style="display:flex;justify-content:space-between"><b>#'+w.c+' • '+w.net+' ₽</b><span style="color:'+(w.paid?'var(--gr)':'var(--g)')+'">'+(w.paid?'Переведено':'В обработке')+'</span></div>'+(w.paid?'<button class="w-full" style="background:var(--gr);color:#000;padding:8px" onclick="confW('+w.id+')">Подтвердить получение</button>':'')+'</div>').join('')+'</div>':''; let lt=usr.n.charAt(0).toUpperCase(); document.getElementById('mc').innerHTML='<button class="x-cl" onclick="uiSnd(4);cl()">✕</button><div class="ava" style="width:56px;height:56px;font-size:24px;margin:2px auto 12px">'+lt+'</div><h3 style="margin-bottom:4px">'+usr.n+'</h3><p style="margin-bottom:0">'+usr.m+'</p><div class="p-sec"><div class="p-bal"><div style="font-size:11px;color:var(--m);margin-bottom:4px">Ваш игровой баланс</div><div style="font-size:26px;font-weight:900;color:var(--gr)">'+Math.floor(bal)+' ₽</div></div></div><div class="p-sec"><div class="p-lbl">Промокод</div><div class="promo-row"><input id="pinp" placeholder="Введите промокод"><button onclick="usePromo()">ОК</button></div>'+(msg?'<div class="p-msg">'+msg+'</div>':'')+'</div>'+wh+'<div class="p-sec" style="margin-top:18px"><button class="w-full" style="margin-top:0;background:linear-gradient(180deg,#ffd700,#f59e0b);color:#1a1100" onclick="uiSnd(4);openW()">Вывести деньги</button><button class="w-full" style="background:#1c2333;border:1px solid var(--b);color:var(--r)" onclick="uiSnd(4);out()">Выйти</button></div>'; document.getElementById('md').classList.add('show'); }
+function openW(){if(sp||seriesActive)return;if(bal<100)return alert('Минимальная сумма для вывода — 100 ₽');clearSnow();document.getElementById('mc').innerHTML='<button class="x-cl" onclick="uiSnd(4);cl()">✕</button><h3>Вывод средств</h3><p>Комиссия <b>5%</b>. Введите сумму и номер телефона СБП.</p><input type="number" id="ws" value="'+Math.floor(bal)+'" min="100" oninput="calcW()" placeholder="Сумма вывода (₽)"><div id="wcalc" style="font-size:12px;color:var(--g);font-weight:800;margin-bottom:10px">К зачислению: '+Math.floor(bal*0.95)+' ₽</div><input type="tel" id="wph" placeholder="Ваш номер телефона (СБП)"><div class="ma"><button style="background:#283147;color:#fff" onclick="uiSnd(4);oPr()">Назад</button><button style="background:var(--gr);color:#000" onclick="subW()">Вывести</button></div>'}
 function calcW(){let s=Math.floor(+document.getElementById('ws').value||0);document.getElementById('wcalc').textContent='К зачислению: '+Math.floor(s*0.95)+' ₽ (комиссия 5%)'}
 function subW(){let s=Math.floor(+document.getElementById('ws').value||0),ph=document.getElementById('wph').value.trim();if(s<100)return alert('Минимум 100 ₽');if(s>bal)return alert('Недостаточно средств!');if(ph.length<6)return alert('Укажите номер телефона!');bal-=s;saveBal(bal);let c=Math.floor(1000+Math.random()*9000),net=Math.floor(s*0.95);let w={id:Date.now(),c:c,gross:s,net:net,ph:ph,n:usr.n,email:usr.m,paid:0};db.ref('wreqs/'+w.id).set(w);uiSnd(5);oPr();}
 function confW(id){db.ref('wreqs/'+id).remove();snd(1);oPr();let st=document.getElementById('s');st.className='st win';st.textContent='Перевод получен!';}
 function out(){usr=null;bal=0;sessionStorage.removeItem('ng_as');sv();cl();}
-function cl(){document.getElementById('md').classList.remove('show')}
+function cl(){clearSnow();document.getElementById('md').classList.remove('show')}
 sv();upd();rSnd();
 </script>
 </body>
